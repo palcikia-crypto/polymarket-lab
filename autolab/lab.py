@@ -322,8 +322,7 @@ def streak_edge(ws):
                 if px < PX_MIN or px > PX_MAX: continue
                 if not s[3] or s[3] < MIN_LIQ: continue
                 win = 1 if ((w["outcome"] == 1) == (side == "Up")) else 0
-                pnl = (1.0 / (px + 0.
-005) - 1.0) if win else -1.0
+                pnl = (1.0 / (px + 0.005) - 1.0) if win else -1.0
                 trades.append({"t": t, "win": win, "pnl": round(pnl, 3), "px": round(px, 3), "tag": w.get("tag", "?")})
                 break
     def agg(sub):
