@@ -209,8 +209,7 @@ function render(st, sg) {
   if (!cl.length) ct += "<tr><td colspan='6' class='fallback'>закрытых сделок пока нет</td></tr>";
   document.getElementById("cls-t").innerHTML = ct;
   var sigs = (sg && sg.signals) || [];
-  document.getElementById("k-scn").textContent = sg ? f(sg.scanne
-d) : "—";
+  document.getElementById("k-scn").textContent = sg ? f(sg.scanned) : "—";
   document.getElementById("sig-n").textContent = sigs.length;
   var st2 = "<tr><th>Стратегия</th><th>Рынок</th><th>Исход</th><th>Цена</th><th>Эдж</th><th>Ликв.</th><th>До конца</th></tr>";
   sigs.slice(0, 25).forEach(function (s2) { st2 += "<tr><td>" + (STR[s2.strategy] || s2.strategy) + "</td><td>" + esc(s2.question).slice(0, 60) + (s2.note ? "<div style='color:var(--dim);font-size:10px'>" + esc(s2.note) + "</div>" : "") + "</td><td><span class='chip" + (s2.tradeable ? " buy'" : "'") + ">" + s2.outcome + "</span></td><td>" + s2.price + "</td><td class='" + (s2.edge > 0 ? "pos" : "") + "'>" + f(s2.edge) + "</td><td>" + Math.round(s2.liq / 1000) + "k</td><td>" + f(s2.days_left) + " дн</td></tr>"; });
