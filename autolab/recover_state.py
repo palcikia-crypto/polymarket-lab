@@ -55,50 +55,47 @@ def score(st):
     return len(st.get("closed") or []) * 10 + len(st.get("positions") or {}) + min(len(st.get("curve") or []), 100) / 100.0
 
 def main():
+    """v3.2: restore ONLY if current state.json is missing or unparseable.
+    Score-based restore resurrected stale paper states after resets."""
     lines = []
     try:
-        shas = subprocess.run(["git", "log", "--format=%H", "--", PATH],
-                              capture_output=True, text=True, timeout=60).stdout.split()
-        lines.append("commits: %d" % len(shas))
-        best, best_sc, best_src = None, -1, None
-        for sha in shas:
-            try:
-                r = subprocess.run(["git", "show", "%s:%s" % (sha, PATH)],
-                                   capture_output=True, text=True, timeout=30)
-                if r.returncode != 0: continue
-                txt = r.stdout
-                st = raw_json(txt)
-                src = "full"
-                if st is None:
-                    st = salvage(txt)
-                    src = "salvage"
-                sc = score(st)
-                lines.append("%s len=%d src=%s score=%s" % (sha[:8], len(txt), src, sc))
-                if sc > best_sc:
-                    best, best_sc, best_src = st, sc, (sha[:8], src)
-            except Exception as e:
-                lines.append("%s error %s" % (sha[:8], e))
-        cur, cur_sc = None, -1
+        cur = None
         if os.path.exists(CUR):
             try:
                 with open(CUR) as f: cur = json.load(f)
-                cur_sc = score(cur)
-            except Exception: pass
-        lines.append("best=%s cur=%s" % (best_sc, cur_sc))
-        if best is not None and best_sc > cur_sc:
-            merged = dict(best)
-            merged.setdefault("closed", [])
-            merged.setdefault("curve", [[time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), round(merged.get("cash", 1000.0), 2)]])
-            merged.setdefault("done_keys", {})
-            merged.setdefault("cal", [])
-            if cur is not None and cur_sc >= 0:
-                merged["runs"] = int(best.get("runs", 0)) + int(cur.get("runs", 0))
-            with open(CUR, "w") as f:
-                json.dump(merged, f, ensure_ascii=False, indent=1)
-            lines.append("RESTORED from %s cash=%.2f positions=%d" % (
-                best_src, merged.get("cash", 0), len(merged.get("positions") or {})))
+            except Exception: cur = None
+        if isinstance(cur, dict) and "cash" in cur and "positions" in cur:
+            lines.append("current state valid - untouched")
         else:
-            lines.append("текущий не хуже - не трогаю")
+            shas = subprocess.run(["git", "log", "--format=%H", "--", PATH],
+                                  capture_output=True, text=True, timeout=60).stdout.split()
+            lines.append("commits: %d" % len(shas))
+            best, best_sc, best_src = None, -1, None
+            for sha in shas:
+                try:
+                    r = subprocess.run(["git", "show", "%s:%s" % (sha, PATH)],
+                                       capture_output=True, text=True, timeout=30)
+                    if r.returncode != 0: continue
+                    txt = r.stdout
+                    st = raw_json(txt)
+                    if st is None:
+                        st = salvage(txt)
+                    sc = score(st)
+                    if sc > best_sc:
+                        best, best_sc, best_src = st, sc, (sha[:8], "salvage" if st else "none")
+                except Exception as e:
+                    lines.append("%s error %s" % (sha[:8], e))
+            if best is not None:
+                merged = dict(best)
+                merged.setdefault("closed", [])
+                merged.setdefault("curve", [[time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), round(merged.get("cash", 1000.0), 2)]])
+                merged.setdefault("done_keys", {})
+                merged.setdefault("cal", [])
+                with open(CUR, "w") as f:
+                    json.dump(merged, f, ensure_ascii=False, indent=1)
+                lines.append("RESTORED from %s cash=%.2f positions=%d" % (best_src, merged.get("cash", 0), len(merged.get("positions") or {})))
+            else:
+                lines.append("nothing to restore")
     except Exception:
         lines.append(traceback.format_exc())
     finally:
