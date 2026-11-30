@@ -21,8 +21,7 @@ body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans
 .panel h2 { font-size:13px; font-weight:700; margin-bottom:10px; }
 .kpis { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
 .kpi { background:var(--card2); border:1px solid var(--border); border-radius:12px; padding:12px; }
-.kpi .label { font-size:10p
-x; color:var(--dim); text-transform:uppercase; letter-spacing:.5px; }
+.kpi .label { font-size:10px; color:var(--dim); text-transform:uppercase; letter-spacing:.5px; }
 .kpi .value { font-size:22px; font-weight:800; margin-top:4px; font-variant-numeric:tabular-nums; }
 .kpi .note { font-size:10px; color:var(--dim); margin-top:2px; }
 .pos { color:var(--green); } .neg { color:var(--red); }
@@ -58,8 +57,7 @@ svg text { font-family:Inter,sans-serif; }
 <button class="on" onclick="show('ov')">📊 Обзор</button>
 <button onclick="show('sig')">⚡ Сигналы</button>
 <button onclick="show('pf')">💼 Портфель</button>
-<button onclick="show('lab')">🧪 Лаборатория</b
-utton>
+<button onclick="show('lab')">🧪 Лаборатория</button>
 <button onclick="show('sht')">⏱ Бинари</button>
 <button onclick="show('sys')">⚙️ Система</button>
 </div>
@@ -166,8 +164,7 @@ function fetchAny(file) {
   return next();
 }
 var STR = { arb:"Арбитраж", momentum:"Импульс", mr:"Возврат к среднему", vols:"Всплеск объёма", fav:"Фаворит", sht5:"Бинарь 5м", sht15:"Бинарь 15м", sht1h:"Бинарь 1ч", stk5:"Стрик 5м", stk15:"Стрик 15м", stk1h:"Стрик 1ч" };
-function show(v) { document.query
-SelectorAll(".view").forEach(function (x) { x.classList.remove("on"); }); document.getElementById("v-" + v).classList.add("on"); document.querySelectorAll(".nav button").forEach(function (b, i) { b.classList.remove("on"); }); event.currentTarget.classList.add("on"); }
+function show(v) { document.querySelectorAll(".view").forEach(function (x) { x.classList.remove("on"); }); document.getElementById("v-" + v).classList.add("on"); document.querySelectorAll(".nav button").forEach(function (b, i) { b.classList.remove("on"); }); event.currentTarget.classList.add("on"); }
 function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
 function f(x) { return x === undefined || x === null || isNaN(x) ? "—" : x; }
 function pct(x) { return (x > 0 ? "+" : "") + x + "%"; }
@@ -298,8 +295,7 @@ function renderSht(sh) {
   var cl = sh.settled || [];
   var ct = "<tr><th>Окно</th><th>Сторона</th><th>Вход</th><th>Итог</th><th>P&L</th></tr>";
   cl.slice(0, 15).forEach(function (c2) { ct += "<tr><td>" + esc(c2.question).slice(0, 45) + "</td><td>" + c2.outcome + "</td><td>" + c2.entry + "</td><td>" + (c2.ret_pct > 0 ? "✅ выигрыш" : "❌ проигрыш") + "</td><td class='" + (c2.ret_pct > 0 ? "pos" : "neg") + "'>" + pct(c2.ret_pct) + "</td></tr>"; });
-  if (!cl.length) ct += "<tr><td colspan='5' class='fallback'>бинарных сделок пока нет — движок ждёт эдж ≥ 5%</td></t
-r>";
+  if (!cl.length) ct += "<tr><td colspan='5' class='fallback'>бинарных сделок пока нет — движок ждёт эдж ≥ 5%</td></tr>";
   document.getElementById("shtc-t").innerHTML = ct;
 }
 function refresh() {
