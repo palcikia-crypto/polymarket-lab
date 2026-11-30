@@ -1,5 +1,5 @@
 {
- "cash": 24696.90895235092,
+ "cash": 27772.128792350923,
  "positions": {
   "will-bitcoin-dip-to-50k-in-november-2026": {
    "question": "Will Bitcoin dip to $50,000 in November?",
@@ -13,37 +13,69 @@
    "opened": "2026-11-25T00:57:55Z",
    "epoch": 1795568275.146779
   },
-  "btc-updown-15m-1796010300": {
+  "btc-updown-5m-1796012400": {
    "kind": "sht",
-   "slug": "btc-updown-15m-1796010300",
-   "question": "Bitcoin Up or Down - November 29, 10:45PM-11:00PM ET",
+   "slug": "btc-updown-5m-1796012400",
+   "question": "Bitcoin Up or Down - November 29, 11:20PM-11:25PM ET",
+   "series": "btc-updown-5m",
+   "outcome": "Up",
+   "strategy": "sht5",
+   "entry": 0.5,
+   "last": 0.5,
+   "shares": 747.24,
+   "usd": 373.62,
+   "opened": "2026-11-30T04:21:25Z",
+   "epoch": 1796012485.1749108,
+   "end_ts": 1796012700,
+   "fair_up": 0.5694
+  },
+  "btc-updown-15m-1796012100": {
+   "kind": "sht",
+   "slug": "btc-updown-15m-1796012100",
+   "question": "Bitcoin Up or Down - November 29, 11:15PM-11:30PM ET",
    "series": "btc-updown-15m",
+   "outcome": "Down",
+   "strategy": "sht15",
+   "entry": 0.48,
+   "last": 0.48,
+   "shares": 512.92,
+   "usd": 246.2,
+   "opened": "2026-11-30T04:21:25Z",
+   "epoch": 1796012485.1749187,
+   "end_ts": 1796013000,
+   "fair_up": 0.2881
+  },
+  "eth-updown-15m-1796012100": {
+   "kind": "sht",
+   "slug": "eth-updown-15m-1796012100",
+   "question": "Ethereum Up or Down - November 29, 11:15PM-11:30PM ET",
+   "series": "eth-updown-15m",
    "outcome": "Up",
    "strategy": "sht15",
-   "entry": 0.76,
-   "last": 0.76,
-   "shares": 1850.76,
-   "usd": 1406.58,
-   "opened": "2026-11-30T03:54:45Z",
-   "epoch": 1796010885.1658335,
-   "end_ts": 1796011200,
-   "fair_up": 0.8536
+   "entry": 0.2,
+   "last": 0.2,
+   "shares": 382.2,
+   "usd": 76.44,
+   "opened": "2026-11-30T04:21:25Z",
+   "epoch": 1796012485.1749244,
+   "end_ts": 1796013000,
+   "fair_up": 0.3196
   },
-  "btc-updown-1h-1796007600": {
+  "sol-updown-5m-1796012400": {
    "kind": "sht",
-   "slug": "btc-updown-1h-1796007600",
-   "question": "Bitcoin Up or Down - November 29, 10:00PM-11:00PM ET",
-   "series": "btc-updown-1h",
-   "outcome": "Up",
-   "strategy": "sht1h",
-   "entry": 0.7,
-   "last": 0.7,
-   "shares": 2009.4,
-   "usd": 1406.58,
-   "opened": "2026-11-30T03:54:45Z",
-   "epoch": 1796010885.1658428,
-   "end_ts": 1796011200,
-   "fair_up": 0.8386
+   "slug": "sol-updown-5m-1796012400",
+   "question": "Solana Up or Down - November 29, 11:20PM-11:25PM ET",
+   "series": "sol-updown-5m",
+   "outcome": "Down",
+   "strategy": "sht5",
+   "entry": 0.49,
+   "last": 0.49,
+   "shares": 173.1,
+   "usd": 84.82,
+   "opened": "2026-11-30T04:21:25Z",
+   "epoch": 1796012485.1749291,
+   "end_ts": 1796012700,
+   "fair_up": 0.3783
   }
  },
  "closed": [
@@ -1390,6 +1422,32 @@
    "opened": "2026-11-29T22:54:27Z",
    "closed": "2026-11-30T03:54:35Z",
    "reason": "нет данных расчёта, выигрыш"
+  },
+  {
+   "question": "Bitcoin Up or Down - November 29, 10:45PM-11:00PM ET",
+   "slug": "btc-updown-15m-1796010300",
+   "outcome": "Up",
+   "entry": 0.76,
+   "exit": 1.0,
+   "ret_pct": 31.45,
+   "strategy": "sht15",
+   "opened": "2026-11-30T03:54:45Z",
+   "closed": "2026-11-30T04:21:16Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - November 29, 10:00PM-11:00PM ET",
+   "slug": "btc-updown-1h-1796007600",
+   "outcome": "Up",
+   "entry": 0.7,
+   "exit": 1.0,
+   "ret_pct": 42.71,
+   "strategy": "sht1h",
+   "opened": "2026-11-30T03:54:45Z",
+   "closed": "2026-11-30T04:21:17Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
@@ -1592,6 +1650,10 @@
   [
    "2026-11-30T03:54:49Z",
    28135.05
+  ],
+  [
+   "2026-11-30T04:21:28Z",
+   29178.2
   ]
  ],
  "done_keys": {
@@ -2142,21 +2204,31 @@
    "p": 0.9561,
    "win": 1,
    "tag": "sht1h"
+  },
+  {
+   "p": 0.8536,
+   "win": 1,
+   "tag": "sht15"
+  },
+  {
+   "p": 0.8386,
+   "win": 1,
+   "tag": "sht1h"
   }
  ],
- "runs": 57,
+ "runs": 58,
  "stats": {
-  "equity": 28135.05,
-  "cash": 24696.91,
-  "open": 3,
-  "trades": 112,
-  "wins": 61,
-  "winrate": 54.5,
-  "pnl_pct": 2713.51,
-  "updated": "2026-11-30T03:54:49Z",
-  "runs": 57,
-  "sht_open": 2,
-  "sht_trades": 109,
-  "sht_pnl": 24790.69
+  "equity": 29178.2,
+  "cash": 27772.13,
+  "open": 5,
+  "trades": 114,
+  "wins": 63,
+  "winrate": 55.3,
+  "pnl_pct": 2817.82,
+  "updated": "2026-11-30T04:21:28Z",
+  "runs": 58,
+  "sht_open": 4,
+  "sht_trades": 111,
+  "sht_pnl": 25833.83
  }
 }
