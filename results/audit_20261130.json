@@ -1,0 +1,1019 @@
+{
+ "updated": "2026-11-30",
+ "method": "every settled 5m/15m/1h window outcome recomputed from Binance 1m/15m/1h candles (open of first candle vs close of last candle in window); Polymarket resolutionSource is Binance",
+ "scope": "all 109 sht trades in results/state.json closed with reason 'no resolution data' (settled at 0.5 by timeout) before fix commit 812eb41",
+ "findings": {
+  "old_stats_invalid": true,
+  "real_winrate_pct": 60.6,
+  "real_total_R": 39.28,
+  "real_ev_per_trade_R": 0.36,
+  "real_by_tag": {
+   "5m": {
+    "n": 51,
+    "winrate": 56.9,
+    "R": 15.35
+   },
+   "15m": {
+    "n": 40,
+    "winrate": 67.5,
+    "R": 19.98
+   },
+   "1h": {
+    "n": 18,
+    "winrate": 55.6,
+    "R": 3.95
+   }
+  },
+  "ties": 1,
+  "honest_equity_replay_5pct_compound_from_1000": 5585,
+  "fake_equity_before_fix": 28135.05,
+  "caveats": [
+   "entry = gamma outcomePrices at scan + 0.005; real CLOB ask can be higher, diag.py records book_vs_gamma each run",
+   "TIE counted as loss (1 case)",
+   "EV is gross of position-size slippage; keep size cap min(5% equity, 2% window liquidity)"
+  ]
+ },
+ "trades": [
+  {
+   "slug": "eth-updown-15m-1794332700",
+   "side": "Down",
+   "entry": 0.15,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1794333000",
+   "side": "Down",
+   "entry": 0.24,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1794333000",
+   "side": "Down",
+   "entry": 0.2,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1794333000",
+   "side": "Down",
+   "entry": 0.125,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1794797100",
+   "side": "Up",
+   "entry": 0.52,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1794797100",
+   "side": "Up",
+   "entry": 0.59,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1794797100",
+   "side": "Up",
+   "entry": 0.64,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1794811500",
+   "side": "Down",
+   "entry": 0.33,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1794903300",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1794903300",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1794936600",
+   "side": "Down",
+   "entry": 0.66,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1794936600",
+   "side": "Down",
+   "entry": 0.81,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 23.3,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1794937200",
+   "side": "Up",
+   "entry": 0.51,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1794937200",
+   "side": "Down",
+   "entry": 0.25,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1794959700",
+   "side": "Up",
+   "entry": 0.2,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1794959700",
+   "side": "Up",
+   "entry": 0.3,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1794959700",
+   "side": "Up",
+   "entry": 0.565,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1794981600",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1794984300",
+   "side": "Down",
+   "entry": 0.41,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 143.7,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1794984600",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1794984600",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795039200",
+   "side": "Up",
+   "entry": 0.152,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795059900",
+   "side": "Up",
+   "entry": 0.82,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 21.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795060500",
+   "side": "Up",
+   "entry": 0.73,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795091400",
+   "side": "Up",
+   "entry": 0.47,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795091700",
+   "side": "Up",
+   "entry": 0.46,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 117.2,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795091700",
+   "side": "Up",
+   "entry": 0.27,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 270,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795091700",
+   "side": "Up",
+   "entry": 0.36,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 177.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795121100",
+   "side": "Down",
+   "entry": 0.445,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 124.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795121700",
+   "side": "Down",
+   "entry": 0.73,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 36.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795121700",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795140000",
+   "side": "Down",
+   "entry": 0.455,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 119.6,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795140000",
+   "side": "Down",
+   "entry": 0.62,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795197600",
+   "side": "Down",
+   "entry": 0.545,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 83.3,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795219200",
+   "side": "Up",
+   "entry": 0.475,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 110.3,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795244400",
+   "side": "Down",
+   "entry": 0.755,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 32.3,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795244400",
+   "side": "Down",
+   "entry": 0.54,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 85,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795244400",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795291200",
+   "side": "Down",
+   "entry": 0.125,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795293900",
+   "side": "Up",
+   "entry": 0.28,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 256.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795293900",
+   "side": "Up",
+   "entry": 0.16,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795305600",
+   "side": "Down",
+   "entry": 0.48,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 108.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795308300",
+   "side": "Down",
+   "entry": 0.86,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 16.2,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795308900",
+   "side": "Up",
+   "entry": 0.18,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795308900",
+   "side": "Up",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795330800",
+   "side": "Up",
+   "entry": 0.375,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 166.4,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795333500",
+   "side": "Up",
+   "entry": 0.74,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 35,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795333800",
+   "side": "Up",
+   "entry": 0.19,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 425.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795333800",
+   "side": "Up",
+   "entry": 0.34,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 193.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795362300",
+   "side": "Up",
+   "entry": 0.475,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 110.3,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795381200",
+   "side": "Up",
+   "entry": 0.49,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 103.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795382100",
+   "side": "Up",
+   "entry": 0.37,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 170,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795398300",
+   "side": "Up",
+   "entry": 0.265,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795398600",
+   "side": "Up",
+   "entry": 0.505,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 97.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795427100",
+   "side": "Down",
+   "entry": 0.89,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 12.2,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795467600",
+   "side": "Up",
+   "entry": 0.235,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 325.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795470300",
+   "side": "Up",
+   "entry": 0.2,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 399.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795470600",
+   "side": "Up",
+   "entry": 0.53,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 88.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795470600",
+   "side": "Up",
+   "entry": 0.55,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 81.6,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795498500",
+   "side": "Up",
+   "entry": 0.17,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795498500",
+   "side": "Up",
+   "entry": 0.5,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795536000",
+   "side": "Up",
+   "entry": 0.355,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795536900",
+   "side": "Up",
+   "entry": 0.61,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 63.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795536900",
+   "side": "Up",
+   "entry": 0.51,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795567500",
+   "side": "Down",
+   "entry": 0.41,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795567500",
+   "side": "Down",
+   "entry": 0.675,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795568100",
+   "side": "Down",
+   "entry": 0.29,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 244.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795568100",
+   "side": "Down",
+   "entry": 0.3,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 233,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795599000",
+   "side": "Down",
+   "entry": 0.62,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 61.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795599000",
+   "side": "Up",
+   "entry": 0.35,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795599600",
+   "side": "Down",
+   "entry": 0.46,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 117.2,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795599600",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795635000",
+   "side": "Down",
+   "entry": 0.54,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 85,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795635300",
+   "side": "Down",
+   "entry": 0.51,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 95.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795635300",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795658400",
+   "side": "Down",
+   "entry": 0.315,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 217.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795659300",
+   "side": "Down",
+   "entry": 0.195,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795659900",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795659900",
+   "side": "Down",
+   "entry": 0.505,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 97.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795690800",
+   "side": "Up",
+   "entry": 0.64,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 56.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795691700",
+   "side": "Up",
+   "entry": 0.53,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 88.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795691700",
+   "side": "Up",
+   "entry": 0.47,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 112.6,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795723200",
+   "side": "Down",
+   "entry": 0.44,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795724100",
+   "side": "Down",
+   "entry": 0.39,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 156.2,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795724100",
+   "side": "Down",
+   "entry": 0.48,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795724100",
+   "side": "Down",
+   "entry": 0.505,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 97.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795747500",
+   "side": "Down",
+   "entry": 0.92,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 8.6,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795748100",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795748100",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795748100",
+   "side": "Down",
+   "entry": 0.5,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 99.8,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795777200",
+   "side": "Up",
+   "entry": 0.145,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795809600",
+   "side": "Up",
+   "entry": 0.11,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795811400",
+   "side": "Up",
+   "entry": 0.16,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 524.4,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795811400",
+   "side": "Up",
+   "entry": 0.26,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795834500",
+   "side": "Up",
+   "entry": 0.32,
+   "real_outcome": "TIE",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795863600",
+   "side": "Up",
+   "entry": 0.4,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795892400",
+   "side": "Down",
+   "entry": 0.47,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 112.6,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-15m-1795892400",
+   "side": "Down",
+   "entry": 0.395,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 152.9,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795912200",
+   "side": "Down",
+   "entry": 0.46,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795912200",
+   "side": "Down",
+   "entry": 0.24,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "sol-updown-5m-1795912200",
+   "side": "Down",
+   "entry": 0.49,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795935600",
+   "side": "Down",
+   "entry": 0.78,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 28.1,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795938300",
+   "side": "Down",
+   "entry": 0.88,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 13.5,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795968000",
+   "side": "Down",
+   "entry": 0.29,
+   "real_outcome": "Up",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795969800",
+   "side": "Up",
+   "entry": 0.23,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-5m-1795970400",
+   "side": "Up",
+   "entry": 0.19,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "eth-updown-5m-1795970400",
+   "side": "Up",
+   "entry": 0.225,
+   "real_outcome": "Down",
+   "win": 0,
+   "ret_pct_real": -100,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-1h-1795989600",
+   "side": "Down",
+   "entry": 0.9,
+   "real_outcome": "Down",
+   "win": 1,
+   "ret_pct_real": 11,
+   "old_ret_pct_fake": null
+  },
+  {
+   "slug": "btc-updown-15m-1795992300",
+   "side": "Up",
+   "entry": 0.29,
+   "real_outcome": "Up",
+   "win": 1,
+   "ret_pct_real": 244.5,
+   "old_ret_pct_fake": null
+  }
+ ]
+}

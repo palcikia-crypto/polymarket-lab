@@ -180,8 +180,9 @@ def make_signals(ms):
 def close_pos(st, key, reason):
     pos = st["positions"].pop(key)
     px = pos.get("last", pos["entry"])
-    ret = px / pos["entry"] - 1.0 - FEE
-    st["cash"] += pos["shares"] * px * (1 - FEE / 2)
+    cash_out = pos["shares"] * px * (1 - FEE / 2)
+    ret = cash_out / pos["usd"] - 1.0
+    st["cash"] += cash_out
     st["closed"].append({"question": pos["question"], "slug": pos["slug"], "outcome": pos["outcome"],
                           "entry": pos["entry"], "exit": px, "ret_pct": round(ret * 100, 2),
                           "strategy": pos["strategy"], "opened": pos["opened"], "closed": now(),
@@ -284,7 +285,7 @@ def sht_trade(st, windows):
         if w["edge_up"] >= SHT_EDGE_MIN: side, px, edge = "Up", w["p_up"], w["edge_up"]
         elif w["edge_down"] >= SHT_EDGE_MIN: side, px, edge = "Down", w["p_down"], w["edge_down"]
         if not side or px < 0.10 or px > 0.97: continue
-        amt = min(0.05 * eq, st["cash"])
+        amt = min(0.05 * eq, st["cash"], 0.02 * max(w["liq"], 1.0))
         if amt < 10: continue
         entry = px + 0.005
         shares = amt / entry
@@ -322,7 +323,7 @@ def sht_trade_streaks(st, windows):
         if pv == 1 and pu - w["p_up"] >= SHT_EDGE_MIN: side, px = "Up", w["p_up"]
         elif pv == 0 and w["p_up"] - pd >= SHT_EDGE_MIN: side, px = "Down", w["p_down"]
         if not side or px < 0.10 or px > 0.97: continue
-        amt = min(0.05 * eq, st["cash"])
+        amt = min(0.05 * eq, st["cash"], 0.02 * max(w["liq"], 1.0))
         if amt < 10: continue
         entry = px + 0.005
         shares = amt / entry
@@ -335,57 +336,89 @@ def sht_trade_streaks(st, windows):
         held.add(w["slug"])
         n_sht += 1
 
+SERIES_MAP = dict((p, (sym, win_s)) for p, sym, win_s, tag in SERIES)
+INVALID_AFTER_S = 86400.0
+
+def market_outcome(slug):
+    """Official resolved outcome prices from gamma; None if not resolved."""
+    pr = None
+    try:
+        mk = fetch(GAMMA + "/markets?slug=" + slug, 10, retries=1)
+        if isinstance(mk, list) and mk:
+            pr = [fnum(x) for x in plist(mk[0].get("outcomePrices", "[]"))]
+    except Exception:
+        pr = None
+    time.sleep(0.3)
+    if not pr or len(pr) != 2 or max(pr) < 0.99:
+        try:
+            ev = fetch(GAMMA + "/events?slug=" + slug, 10, retries=1)
+            if isinstance(ev, list) and ev:
+                e0 = ev[0]
+                src = e0 if e0.get("outcomePrices") else (e0.get("markets") or [{}])[0]
+                pr = [fnum(x) for x in plist(src.get("outcomePrices", "[]"))]
+        except Exception:
+            pr = None
+        time.sleep(0.3)
+    if pr and len(pr) == 2 and max(pr) >= 0.99:
+        return pr
+    return None
+
+def binance_outcome(sym, start, end):
+    """Fallback: Up if close of last 1m candle in window > open of first candle."""
+    kl = klines(sym)
+    if not kl: return None
+    o = None; c = None
+    for ts, op, cl in kl:
+        if ts == start: o = op
+        if ts == end - 60: c = cl
+    if o is None or c is None or o <= 0 or c <= 0: return None
+    if c == o: return None  # exact tie: needs official resolution
+    return 1.0 if c > o else 0.0
+
 def settle_sht(st):
+    t_now = time.time()
     for key in list(st["positions"].keys()):
         pos = st["positions"].get(key)
         if not pos or pos.get("kind") != "sht": continue
-        if time.time() < pos["end_ts"] + 120: continue
-        final = None
-        if time.time() > pos["end_ts"] + 7200:
-            final = 0.5
-            reason = "нет данных расчёта"
-        else:
-            pr = None
-            try:
-                mk = fetch(GAMMA + "/markets?slug=" + pos["slug"], 10, retries=1)
-                if isinstance(mk, list) and mk:
-                    pr = [fnum(x) for x in plist(mk[0].get("outcomePrices", "[]"))]
-            except Exception:
-                pr = None
-            time.sleep(0.3)
-            if not pr or len(pr) != 2 or max(pr) < 0.99:
-                # закрытые окна удаляются из /markets - берём исход из /events
-                try:
-                    ev = fetch(GAMMA + "/events?slug=" + pos["slug"], 10, retries=1)
-                    if isinstance(ev, list) and ev:
-                        e0 = ev[0]
-                        src = e0 if e0.get("outcomePrices") else (e0.get("markets") or [{}])[0]
-                        pr = [fnum(x) for x in plist(src.get("outcomePrices", "[]"))]
-                except Exception:
-                    pass
-                time.sleep(0.3)
-            if pr and len(pr) == 2 and max(pr) >= 0.99:
+        if t_now < pos["end_ts"] + 120: continue
+        final, reason = None, None
+        if t_now <= pos["end_ts"] + INVALID_AFTER_S:
+            pr = market_outcome(pos["slug"])
+            if pr:
                 idx = 0 if pos["outcome"] == "Up" else 1
-                final = pr[idx]
-                reason = "расчёт рынка"
+                final, reason = pr[idx], "official market resolution"
+            elif t_now >= pos["end_ts"] + 300:
+                sw = SERIES_MAP.get(pos.get("series", ""))
+                if sw:
+                    bo = binance_outcome(sw[0], pos["end_ts"] - sw[1], pos["end_ts"])
+                    if bo is not None:
+                        final, reason = bo, "binance open/close of window"
+        else:
+            final, reason = 0.5, "no resolution data in 24h, settled 0.5"
         if final is None: continue
         st["positions"].pop(key)
-        payout = pos["shares"] * final
+        payout = pos["shares"] * final * (1 - FEE / 2)
+        st["cash"] += payout
         win = final >= 0.5
-        st["cash"] += payout * (1 - FEE / 2)
+        valid = final in (0.0, 1.0)
         ret = payout / pos["usd"] - 1.0
         st["closed"].append({"question": pos["question"], "slug": pos["slug"],
-            "outcome": pos["outcome"], "entry": pos["entry"], "exit": 1.0 if win else 0.0,
+            "outcome": pos["outcome"], "entry": pos["entry"], "exit": final,
             "ret_pct": round(ret * 100, 2), "strategy": pos["strategy"],
             "opened": pos["opened"], "closed": now(),
-            "reason": reason + (", выигрыш" if win else ", проигрыш")})
+            "invalid": (not valid),
+            "reason": reason + (", win" if win else ", loss") + ("" if valid else ", EXCLUDED from stats")})
         st["closed"] = st["closed"][-300:]
-        p_model = pos["fair_up"] if pos["outcome"] == "Up" else round(1.0 - pos["fair_up"], 4)
-        st.setdefault("cal", []).append({"p": p_model, "win": 1 if win else 0, "tag": pos["strategy"]})
-        st["cal"] = st["cal"][-500:]
-        st["stats"] = st.get("stats") or {}
-        st["stats"]["sht_trades"] = int(st["stats"].get("sht_trades", 0)) + 1
-        st["stats"]["sht_pnl"] = round(float(st["stats"].get("sht_pnl", 0)) + payout - pos["usd"], 2)
+        if valid:
+            p_model = pos["fair_up"] if pos["outcome"] == "Up" else round(1.0 - pos["fair_up"], 4)
+            st.setdefault("cal", []).append({"p": p_model, "win": 1 if win else 0, "tag": pos["strategy"]})
+            st["cal"] = st["cal"][-500:]
+            st["stats"] = st.get("stats") or {}
+            st["stats"]["sht_trades"] = int(st["stats"].get("sht_trades", 0)) + 1
+            st["stats"]["sht_pnl"] = round(float(st["stats"].get("sht_pnl", 0)) + payout - pos["usd"], 2)
+        else:
+            st["stats"] = st.get("stats") or {}
+            st["stats"]["invalid_settles"] = int(st["stats"].get("invalid_settles", 0)) + 1
 
 LAB_CAP = 1500
 LAB_SNAPS = 6
@@ -452,7 +485,7 @@ def main():
         if len(st["positions"]) >= MAX_POS or st["cash"] < 20: break
         if not s["tradeable"] or s["slug"] in held or s["slug"] in keys: continue
         if not (0.06 <= s["price"] <= 0.94) or s["liq"] < 2000.0 or s["edge"] <= 0: continue
-        amt = min(0.05 * eq, st["cash"])
+        amt = min(0.05 * eq, st["cash"], 0.02 * max(s["liq"], 1.0))
         if amt < 10: continue
         shares = amt * (1 - FEE / 2) / s["price"]
         st["cash"] -= amt
@@ -482,7 +515,7 @@ def main():
     jsave(ST["state"], st)
     jsave(ST["signals"], {"updated": now(), "scanned": len(ms), "signals": sigs})
     jsave(ST["scan"], {"updated": now(), "scanned": len(ms), "runs": st["runs"]})
-    live = [w for w in windows if w["start"] <= time.time() < w["end"] or "fair_up" in w]
+    live = [w for w in windows if (w["start"] <= time.time() < w["end"]) and ("fair_up" in w)]
     live.sort(key=lambda x: x["end"])
     settled_sht = [c for c in closed if str(c.get("strategy", "")).startswith(("sht", "stk"))][::-1][:12]
     jsave(ST["sht"], {"updated": now(), "live": live[:14],
