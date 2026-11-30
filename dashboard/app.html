@@ -187,8 +187,7 @@ function drawCurve(c) {
 function render(st, sg) {
   if (!st) return;
   var s = st.stats || {};
-  document.getElementById
-("k-eq").textContent = "$" + f(s.equity);
+  document.getElementById("k-eq").textContent = "$" + f(s.equity);
   var pn = s.pnl_pct;
   document.getElementById("k-pnl").textContent = pn !== undefined ? pct(pn) + " от старта" : "";
   document.getElementById("k-open").textContent = f(s.open);
@@ -254,8 +253,7 @@ function renderLab(l) {
   (l.hyp || []).forEach(function (h) {
     t += "<tr><td>" + esc(h.name) + "<div style='color:var(--dim);font-size:10px'>" + esc(h.note || "") + "</div></td><td>" + f(h.is_n) + "</td><td>" + (h.is_v === null || h.is_v === undefined ? "—" : esc(String(h.is_v))) + "</td><td>" + f(h.oos_n) + "</td><td>" + (h.oos_v === null || h.oos_v === undefined ? "—" : esc(String(h.oos_v))) + "</td><td class='" + ((String(h.status).indexOf("✨") === 0 || String(h.status).indexOf("✅") === 0) ? "pos" : (String(h.status).indexOf("❌") === 0 ? "neg" : "")) + "'>" + h.status + "</td></tr>";
   });
-  if (!(l.hyp || []).length) t += "<tr><td colspan='6' class='fallback'>гипотезы появятся после первых размеченных окон (во
-ркер пишет снимки каждые 5 мин, лаборатория размечает исходы каждые 30 мин)</td></tr>";
+  if (!(l.hyp || []).length) t += "<tr><td colspan='6' class='fallback'>гипотезы появятся после первых размеченных окон (воркер пишет снимки каждые 5 мин, лаборатория размечает исходы каждые 30 мин)</td></tr>";
   document.getElementById("hyp-t").innerHTML = t;
   var bt = "<tr><th>Цена Up (бин)</th><th>n окон</th><th>Рынок</th><th>Реально</th><th>OOS реально</th><th>Сдвиг</th></tr>";
   (l.bins || []).forEach(function (b) {
