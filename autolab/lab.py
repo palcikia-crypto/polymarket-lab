@@ -42,8 +42,7 @@ def fetch(url, timeout=12):
 
 def jload(path, default):
     try:
-        with open(path) as f: return json.
-load(f)
+        with open(path) as f: return json.load(f)
     except Exception: return default
 
 def jsave(path, obj):
@@ -98,8 +97,7 @@ def backfill(lab):
                 slug = ev.get("slug", "")
                 mm = re.search(r"(\d{9,})$", slug)
                 if not mm or slug in lab: continue
-                src = ev if ev.get("outcomePrices") else (ev.get("market
-s") or [{}])[0]
+                src = ev if ev.get("outcomePrices") else (ev.get("markets") or [{}])[0]
                 pr = [fnum(x) for x in plist(src.get("outcomePrices", "[]"))]
                 if len(pr) != 2 or max(pr) < 0.99: continue
                 start = int(mm.group(1))
@@ -145,8 +143,7 @@ def settle(lab):
 
 def windows_sorted(lab):
     ws = [dict(e, slug=k) for k, e in lab.items() if e.get("outcome") is not None]
-    ws.sort(key=lambda w: w["star
-t"])
+    ws.sort(key=lambda w: w["start"])
     return ws
 
 def split_ids(ws):
@@ -235,8 +232,7 @@ def calib_bins(ws, ids_is):
             if x[0] >= w["start"] and x[1] is not None:
                 s = x
         if s is None: continue
-        rows.app
-end((s[1], w["outcome"], "is" if w["slug"] in ids_is else "oos"))
+        rows.append((s[1], w["outcome"], "is" if w["slug"] in ids_is else "oos"))
     bins = []
     for i in range(20):
         lo, hi = i / 20.0, (i + 1) / 20.0
@@ -363,8 +359,7 @@ def hyps(model, rule, bins, stk, ws, hours, se):
           model["oos"]["brier"] is not None and model["oos"]["brier"] < 0.25 and oos_n >= MIN_OOS
     add("Модель точнее монетки", "Brier < 0.25 на обеих половинах",
         model["is"]["n"], model["is"]["brier"], oos_n, model["oos"]["brier"],
-        ok1, model["oos"]["n"] < MIN_OOS or model[
-"is"]["n"] < 30)
+        ok1, model["oos"]["n"] < MIN_OOS or model["is"]["n"] < 30)
     # H2: модель не хуже рынка
     mb_is = model["mkt_brier"]["is"]
     mb_oos = model["mkt_brier"]["oos"]
@@ -395,8 +390,7 @@ def hyps(model, rule, bins, stk, ws, hours, se):
                               (s["p_after_dn"] is not None and abs(s["p_after_dn"] - 0.5) >= STK_DEV)]
     ok5 = not dev
     add("Стрики не дают эджа (эффективность)", "P(Up) после серии k в пределах 5010%",
-        len(big), "ук
-лонений: " + str(len(dev)), len(big), "уклонений: " + str(len(dev)),
+        len(big), "уклонений: " + str(len(dev)), len(big), "уклонений: " + str(len(dev)),
         ok5, len(ws) < 300)
     if not ok5 and len(ws) >= 300:
         H[-1]["status"] = " паттерн: стрики влияют на исход"
@@ -448,7 +442,7 @@ b)
     settled = len(ws)
     snaps = sum(len(e.get("snaps", [])) for e in lab.values())
     span_h = round((max(w["start"] for w in ws) - min(w["start"] for w in ws)) / 3600.0, 1) if ws else 0
-    golden = [h for h in H if h["ok"] and h["status"].startswith("")]
+    golden = [h for h in H if h["ok"] and h["status"].startswith(" подтверждено")]
     if settled < READY_N:
         note = "Размечено " + str(settled) + " окон из " + str(len(lab)) + " в базе. Наджные выводы с ~" + str(READY_N) + " размеченных окон (сейчас " + str(round(100.0 * settled / READY_N)) + "% пути). Правила зафиксированы заранее - подгонки нет."
     else:
@@ -473,10 +467,9 @@ b)
     jsave(OUT, out)
     h3 = [h for h in H if h["name"].startswith("Правило")]
     jsave("results/strategies.json", {"updated": now(),
-        "rule_v2": {"status": h3
-[0]["status"] if h3 else " копим данные", "ev_oos": rule["oos"]["ev"], "n_oos": rule["oos"]["n"]},
+        "rule_v2": {"status": h3[0]["status"] if h3 else " копим данные", "ev_oos": rule["oos"]["ev"], "n_oos": rule["oos"]["n"]},
         "golden": [g["name"] for g in golden],
-        "patterns": [h["name"] + " | " + h["note"] for h in H if h["status"].startswith("")],
+        "patterns": [h["name"] + " | " + h["note"] for h in H if h["status"].startswith(" паттерн")],
         "streak_v1": {"status": h8s, "probs": se["probs"], "oos": se["oos"]}})
     print("lab: windows %d, settled %d (+%d), snaps %d, hyps %d, golden %d" % (
         len(lab), settled, done, snaps, len(H), len(golden)))
