@@ -72,11 +72,36 @@ def main():
         try:
             evs = json.loads(r6["_body"])
             res["sht_newest"] = []
+            tok, gprice = None, None
             for e in (evs or [])[:5]:
                 src = e if e.get("outcomePrices") else (e.get("markets") or [{}])[0]
                 res["sht_newest"].append({"slug": e.get("slug"), "endDate": e.get("endDate"),
                                           "closed": e.get("closed"), "active": e.get("active"),
                                           "outcomePrices": src.get("outcomePrices")})
+                if tok is None:
+                    try: tok = json.loads(src.get("clobTokenIds", "[]") or "[]")
+                    except Exception: tok = None
+                    try: gprice = json.loads(src.get("outcomePrices", "[]") or "[]")
+                    except Exception: gprice = None
+            if tok and isinstance(tok, list) and tok and gprice and len(gprice) == 2:
+                rb = probe(CLOB + "/book?token_id=" + str(tok[0]))
+                rb.pop("_body", None)
+                p.append(rb)
+                if rb.get("ok"):
+                    try:
+                        book = getjson(CLOB + "/book?token_id=" + str(tok[0]))
+                        bids = book.get("bids") or []
+                        asks = book.get("asks") or []
+                        best_bid = float(bids[-1]["price"]) if bids else None
+                        best_ask = float(asks[-1]["price"]) if asks else None
+                        res["sht_book_vs_gamma"] = {"slug": (evs[0] or {}).get("slug"),
+                            "best_bid": best_bid, "best_ask": best_ask,
+                            "spread": round(best_ask - best_bid, 4) if best_bid is not None and best_ask is not None else None,
+                            "gamma_up": float(gprice[0]) if gprice else None,
+                            "delta_ask_minus_gamma": round(best_ask - float(gprice[0]), 4) if best_ask is not None and gprice else None,
+                            "bid_levels": len(bids), "ask_levels": len(asks)}
+                    except Exception as e:
+                        res["sht_book_error"] = str(e)
         except Exception as e:
             res["sht_newest_error"] = str(e)
     r6.pop("_body", None)
