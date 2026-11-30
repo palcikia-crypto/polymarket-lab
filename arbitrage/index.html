@@ -181,8 +181,7 @@ footer a{color:var(--dim)}
       if(filter&&d.name.toLowerCase().indexOf(filter)<0)continue;
       list.push(d);
     }
-    if(sortKey!=="roi"||sortDir!=
-=-1){
+    if(sortKey!=="roi"||sortDir!==-1){
       list.sort(function(a,b){
         var x=a[sortKey],y=b[sortKey];
         if(sortKey==="name")return sortDir*(a.name<b.name?-1:a.name>b.name?1:0);
@@ -224,8 +223,7 @@ footer a{color:var(--dim)}
 
   function load(){
     var RAW="https://raw.githubusercontent.com/palcikia-crypto/polymarket-lab/master/arbitrage/data.json";
-    fetch("data.json?
-t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return fetch(RAW+"?t="+Date.now()).then(function(r){return r.json()})}).then(function(s){
+    fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return fetch(RAW+"?t="+Date.now()).then(function(r){return r.json()})}).then(function(s){
       apply(s);
     }).catch(function(){
       document.getElementById("emptyTxt").textContent="Не удалось загрузить data.json — загляните во вкладку Actions";
