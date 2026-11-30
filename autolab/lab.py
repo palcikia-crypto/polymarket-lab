@@ -423,8 +423,7 @@ def main():
     lab = jload(SRC, {})
     if not isinstance(lab, dict): lab = {}
     cleanup(lab)
-    bf = backfill(la
-b)
+    bf = backfill(lab)
     done = settle(lab)
     ws = windows_sorted(lab)
     ws_snap = [w for w in ws if w.get("snaps")]
