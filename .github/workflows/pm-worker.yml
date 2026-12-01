@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: write
+  actions: write
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -36,3 +37,13 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add results/ || true
           git diff --cached --quiet || (git commit -m "auto: pm scan [skip ci]" && for i in 1 2 3; do git fetch origin && git rebase origin/main && git push origin HEAD:main && break; done)
+      - name: Reloop (24/7 chain)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin main
+          git rebase origin/main || true
+          if [ -f results/LOOP_STOP ]; then echo "LOOP_STOP set: chain halted"; exit 0; fi
+          sleep 120
+          gh api -X POST repos/palcikia-crypto/polymarket-lab/actions/workflows/pm-worker.yml/dispatches -f ref=main && echo "next run dispatched" || echo "dispatch failed, watchdog will revive"

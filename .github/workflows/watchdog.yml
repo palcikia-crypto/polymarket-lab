@@ -1,0 +1,38 @@
+name: watchdog
+on:
+  schedule:
+    - cron: "4,24,44 * * * *"
+    - cron: "12,32,52 * * * *"
+    - cron: "18,38,58 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  revive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Revive pm-worker if stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api repos/palcikia-crypto/polymarket-lab/contents/results/LOOP_STOP --jq .name >/dev/null 2>&1; then echo "LOOP_STOP set: skipping"; exit 0; fi
+          LAST=$(gh api "repos/palcikia-crypto/polymarket-lab/actions/workflows/pm-worker.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
+          AGE=$(( ( $(date +%s) - $(date -d "$LAST" +%s) ) / 60 ))
+          echo "last pm-worker run: $LAST (age $AGE min)"
+          if [ "$AGE" -gt 35 ]; then
+            gh api -X POST repos/palcikia-crypto/polymarket-lab/actions/workflows/pm-worker.yml/dispatches -f ref=main
+            echo "pm-worker revived"
+          fi
+      - name: Revive pm-lab if stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST=$(gh api "repos/palcikia-crypto/polymarket-lab/actions/workflows/pm-lab.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
+          AGE=$(( ( $(date +%s) - $(date -d "$LAST" +%s) ) / 60 ))
+          echo "last pm-lab run: $LAST (age $AGE min)"
+          if [ "$AGE" -gt 150 ]; then
+            gh api -X POST repos/palcikia-crypto/polymarket-lab/actions/workflows/pm-lab.yml/dispatches -f ref=main
+            echo "pm-lab revived"
+          fi
