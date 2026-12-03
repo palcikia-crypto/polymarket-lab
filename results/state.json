@@ -1,5 +1,5 @@
 {
- "cash": 152331.08586422272,
+ "cash": 152227.76586422272,
  "positions": {
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
@@ -7,7 +7,7 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.939,
-   "last": 0.9165,
+   "last": 0.913,
    "shares": 2688.87,
    "usd": 2527.38,
    "opened": "2026-12-03T06:42:06Z",
@@ -19,27 +19,11 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.85,
-   "last": 0.808,
+   "last": 0.8075,
    "shares": 4461.84,
    "usd": 3796.36,
    "opened": "2026-12-03T14:18:05Z",
    "epoch": 1796307485.6550949
-  },
-  "eth-updown-15m-1796323500": {
-   "kind": "sht",
-   "slug": "eth-updown-15m-1796323500",
-   "question": "Ethereum Up or Down - December 3, 1:45PM-2:00PM ET",
-   "series": "eth-updown-15m",
-   "outcome": "Up",
-   "strategy": "sht15",
-   "entry": 0.27,
-   "last": 0.27,
-   "shares": 253.26,
-   "usd": 68.38,
-   "opened": "2026-12-03T18:50:19Z",
-   "epoch": 1796323819.7247,
-   "end_ts": 1796324400,
-   "fair_up": 0.3501
   },
   "btc-updown-5m-1796324400": {
    "kind": "sht",
@@ -88,22 +72,25 @@
    "epoch": 1796324568.7353246,
    "end_ts": 1796324700,
    "fair_up": 0.786
+  },
+  "btc-updown-15m-1796324400": {
+   "kind": "sht",
+   "slug": "btc-updown-15m-1796324400",
+   "question": "Bitcoin Up or Down - December 3, 2:00PM-2:15PM ET",
+   "series": "btc-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.54,
+   "last": 0.54,
+   "shares": 191.33,
+   "usd": 103.32,
+   "opened": "2026-12-03T19:05:16Z",
+   "epoch": 1796324716.4797604,
+   "end_ts": 1796325300,
+   "fair_up": 0.6353
   }
  },
  "closed": [
-  {
-   "question": "Ethereum Up or Down - December 3, 3:45AM-3:50AM ET",
-   "slug": "eth-updown-5m-1796287500",
-   "outcome": "Down",
-   "entry": 0.67,
-   "exit": 1.0,
-   "ret_pct": 49.11,
-   "strategy": "sht5",
-   "opened": "2026-12-03T08:47:46Z",
-   "closed": "2026-12-03T08:52:38Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
   {
    "question": "Ethereum Up or Down - December 3, 3:50AM-3:55AM ET",
    "slug": "eth-updown-5m-1796287800",
@@ -3987,6 +3974,19 @@
    "closed": "2026-12-03T19:02:40Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 3, 1:45PM-2:00PM ET",
+   "slug": "eth-updown-15m-1796323500",
+   "outcome": "Up",
+   "entry": 0.27,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht15",
+   "opened": "2026-12-03T18:50:19Z",
+   "closed": "2026-12-03T19:05:10Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
   }
  ],
  "curve": [
@@ -9365,9 +9365,13 @@
   [
    "2026-12-03T19:02:51Z",
    159178.86
+  ],
+  [
+   "2026-12-03T19:05:20Z",
+   159098.84
   ]
  ],
- "runs": 1343,
+ "runs": 1344,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -11210,21 +11214,26 @@
    "p": 0.7914,
    "win": 1,
    "tag": "sht1h"
+  },
+  {
+   "p": 0.3501,
+   "win": 0,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 159178.86,
-  "cash": 152331.09,
+  "equity": 159098.84,
+  "cash": 152227.77,
   "open": 6,
   "trades": 300,
-  "wins": 205,
-  "winrate": 68.3,
-  "pnl_pct": 15817.89,
-  "updated": "2026-12-03T19:02:51Z",
-  "runs": 1343,
+  "wins": 204,
+  "winrate": 68.0,
+  "pnl_pct": 15809.88,
+  "updated": "2026-12-03T19:05:20Z",
+  "runs": 1344,
   "sht_open": 4,
-  "sht_trades": 367,
-  "sht_pnl": 25012.33
+  "sht_trades": 368,
+  "sht_pnl": 24943.95
  }
 }
