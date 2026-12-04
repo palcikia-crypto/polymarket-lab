@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:31:19Z",
+ "updated": "2026-12-04T19:33:52Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.495,
    "liq": 31119,
    "accepting": true,
-   "fair_up": 0.3476,
-   "edge_up": -0.1574,
-   "edge_down": 0.1574,
-   "tau_s": 228
+   "fair_up": 0.7379,
+   "edge_up": 0.2329,
+   "edge_down": -0.2329,
+   "tau_s": 79
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.515,
    "liq": 10543,
    "accepting": true,
-   "fair_up": 0.4451,
-   "edge_up": -0.0399,
-   "edge_down": 0.0399,
-   "tau_s": 225
+   "fair_up": 0.8006,
+   "edge_up": 0.3156,
+   "edge_down": -0.3156,
+   "tau_s": 74
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.485,
    "liq": 4900,
    "accepting": true,
-   "fair_up": 0.4465,
-   "edge_up": -0.0685,
-   "edge_down": 0.0685,
-   "tau_s": 224
+   "fair_up": 0.9436,
+   "edge_up": 0.4286,
+   "edge_down": -0.4286,
+   "tau_s": 71
   },
   {
    "series": "btc-updown-15m",
@@ -68,10 +68,10 @@
    "p_down": 0.495,
    "liq": 13396,
    "accepting": true,
-   "fair_up": 0.4185,
-   "edge_up": -0.0865,
-   "edge_down": 0.0865,
-   "tau_s": 827
+   "fair_up": 0.5862,
+   "edge_up": 0.0812,
+   "edge_down": -0.0812,
+   "tau_s": 676
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1796412600,
    "end": 1796413500,
-   "p_up": 0.465,
-   "p_down": 0.535,
+   "p_up": 0.485,
+   "p_down": 0.515,
    "liq": 8572,
    "accepting": true,
-   "fair_up": 0.4712,
-   "edge_up": 0.0062,
-   "edge_down": -0.0062,
-   "tau_s": 824
+   "fair_up": 0.6107,
+   "edge_up": 0.1257,
+   "edge_down": -0.1257,
+   "tau_s": 672
   },
   {
    "series": "btc-updown-1h",
@@ -100,22 +100,48 @@
    "win_s": 3600,
    "start": 1796410800,
    "end": 1796414400,
-   "p_up": 0.86,
-   "p_down": 0.14,
-   "liq": 5604,
+   "p_up": 0.895,
+   "p_down": 0.105,
+   "liq": 6565,
    "accepting": true,
-   "fair_up": 0.7769,
-   "edge_up": -0.0831,
-   "edge_down": 0.0831,
-   "tau_s": 1726
+   "fair_up": 0.8618,
+   "edge_up": -0.0332,
+   "edge_down": 0.0332,
+   "tau_s": 1575
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1896,
+  "brier": 0.1897,
   "acc": 66.4
  },
  "settled": [
+  {
+   "question": "Ethereum Up or Down - December 4, 2:15PM-2:30PM ET",
+   "slug": "eth-updown-15m-1796411700",
+   "outcome": "Down",
+   "entry": 0.62,
+   "exit": 0.995,
+   "ret_pct": 60.32,
+   "strategy": "sht15",
+   "opened": "2026-12-04T19:18:36Z",
+   "closed": "2026-12-04T19:33:36Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 4, 2:15PM-2:30PM ET",
+   "slug": "btc-updown-15m-1796411700",
+   "outcome": "Down",
+   "entry": 0.56,
+   "exit": 1.0,
+   "ret_pct": 78.39,
+   "strategy": "sht15",
+   "opened": "2026-12-04T19:18:36Z",
+   "closed": "2026-12-04T19:33:36Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Bitcoin Up or Down - December 4, 2:20PM-2:25PM ET",
    "slug": "btc-updown-5m-1796412000",
@@ -245,32 +271,6 @@
    "closed": "2026-12-04T19:03:11Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 4, 1:45PM-2:00PM ET",
-   "slug": "eth-updown-15m-1796409900",
-   "outcome": "Down",
-   "entry": 0.845,
-   "exit": 0.9995,
-   "ret_pct": 18.16,
-   "strategy": "sht15",
-   "opened": "2026-12-04T18:55:44Z",
-   "closed": "2026-12-04T19:03:11Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 4, 1:45PM-2:00PM ET",
-   "slug": "btc-updown-15m-1796409900",
-   "outcome": "Up",
-   "entry": 0.43,
-   "exit": 0.0005,
-   "ret_pct": -99.88,
-   "strategy": "sht15",
-   "opened": "2026-12-04T18:50:29Z",
-   "closed": "2026-12-04T19:03:10Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
   }
  ]
 }
