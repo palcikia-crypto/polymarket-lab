@@ -1,37 +1,56 @@
 {
- "cash": 225110.44791652268,
+ "cash": 224557.21786492268,
  "positions": {
-  "eth-updown-5m-1796379000": {
+  "btc-updown-15m-1796379300": {
    "kind": "sht",
-   "slug": "eth-updown-5m-1796379000",
-   "question": "Ethereum Up or Down - December 4, 5:10AM-5:15AM ET",
-   "series": "eth-updown-5m",
-   "outcome": "Down",
-   "strategy": "sht5",
-   "entry": 0.31,
-   "last": 0.31,
-   "shares": 330.32,
-   "usd": 102.4,
-   "opened": "2026-12-04T10:12:36Z",
-   "epoch": 1796379156.9453886,
-   "end_ts": 1796379300,
-   "fair_up": 0.6193
+   "slug": "btc-updown-15m-1796379300",
+   "question": "Bitcoin Up or Down - December 4, 5:15AM-5:30AM ET",
+   "series": "btc-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.6,
+   "last": 0.6,
+   "shares": 454.13,
+   "usd": 272.48,
+   "opened": "2026-12-04T10:20:12Z",
+   "epoch": 1796379612.2171986,
+   "end_ts": 1796380200,
+   "fair_up": 0.9442
+  },
+  "btc-updown-1h-1796378400": {
+   "kind": "sht",
+   "slug": "btc-updown-1h-1796378400",
+   "question": "Bitcoin Up or Down - December 4, 5:00AM-6:00AM ET",
+   "series": "btc-updown-1h",
+   "outcome": "Up",
+   "strategy": "sht1h",
+   "entry": 0.435,
+   "last": 0.435,
+   "shares": 272.28,
+   "usd": 118.44,
+   "opened": "2026-12-04T10:20:12Z",
+   "epoch": 1796379612.217207,
+   "end_ts": 1796382000,
+   "fair_up": 0.7438
+  },
+  "eth-updown-15m-1796379300": {
+   "kind": "sht",
+   "slug": "eth-updown-15m-1796379300",
+   "question": "Ethereum Up or Down - December 4, 5:15AM-5:30AM ET",
+   "series": "eth-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.585,
+   "last": 0.585,
+   "shares": 280.27,
+   "usd": 163.96,
+   "opened": "2026-12-04T10:20:12Z",
+   "epoch": 1796379612.2172122,
+   "end_ts": 1796380200,
+   "fair_up": 0.8797
   }
  },
  "closed": [
-  {
-   "question": "Bitcoin Up or Down - December 3, 6:05PM-6:10PM ET",
-   "slug": "btc-updown-5m-1796339100",
-   "outcome": "Down",
-   "entry": 0.34,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht5",
-   "opened": "2026-12-03T23:06:47Z",
-   "closed": "2026-12-03T23:14:15Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
   {
    "question": "Ethereum Up or Down - December 3, 6:05PM-6:10PM ET",
    "slug": "eth-updown-5m-1796339100",
@@ -3916,13 +3935,22 @@
    "closed": "2026-12-04T10:17:34Z",
    "invalid": false,
    "reason": "official market resolution, win"
+  },
+  {
+   "question": "Ethereum Up or Down - December 4, 5:10AM-5:15AM ET",
+   "slug": "eth-updown-5m-1796379000",
+   "outcome": "Down",
+   "entry": 0.31,
+   "exit": 0.005,
+   "ret_pct": -98.39,
+   "strategy": "sht5",
+   "opened": "2026-12-04T10:12:36Z",
+   "closed": "2026-12-04T10:20:03Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
   }
  ],
  "curve": [
-  [
-   "2026-12-01T08:32:54Z",
-   23645.83
-  ],
   [
    "2026-12-01T08:35:22Z",
    23645.83
@@ -9918,9 +9946,13 @@
   [
    "2026-12-04T10:17:46Z",
    225212.85
+  ],
+  [
+   "2026-12-04T10:20:15Z",
+   225112.1
   ]
  ],
- "runs": 1699,
+ "runs": 1700,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -12432,16 +12464,16 @@
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 225212.85,
-  "cash": 225110.45,
-  "open": 1,
+  "equity": 225112.1,
+  "cash": 224557.22,
+  "open": 3,
   "trades": 300,
   "wins": 222,
   "winrate": 74.0,
-  "pnl_pct": 22421.28,
-  "updated": "2026-12-04T10:17:46Z",
-  "runs": 1699,
-  "sht_open": 1,
+  "pnl_pct": 22411.21,
+  "updated": "2026-12-04T10:20:15Z",
+  "runs": 1700,
+  "sht_open": 3,
   "sht_trades": 534,
   "sht_pnl": 55918.5
  }
