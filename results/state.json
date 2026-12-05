@@ -1,5 +1,5 @@
 {
- "cash": 317303.81470726244,
+ "cash": 317077.27099726244,
  "positions": {
   "btc-updown-1h-1796482800": {
    "kind": "sht",
@@ -33,37 +33,40 @@
    "end_ts": 1796484600,
    "fair_up": 0.9123
   },
-  "sol-updown-5m-1796484000": {
+  "btc-updown-5m-1796484300": {
    "kind": "sht",
-   "slug": "sol-updown-5m-1796484000",
-   "question": "Solana Up or Down - December 5, 10:20AM-10:25AM ET",
-   "series": "sol-updown-5m",
+   "slug": "btc-updown-5m-1796484300",
+   "question": "Bitcoin Up or Down - December 5, 10:25AM-10:30AM ET",
+   "series": "btc-updown-5m",
    "outcome": "Up",
    "strategy": "sht5",
-   "entry": 0.525,
-   "last": 0.525,
-   "shares": 133.71,
-   "usd": 70.2,
-   "opened": "2026-12-05T15:22:42Z",
-   "epoch": 1796484162.237039,
-   "end_ts": 1796484300,
-   "fair_up": 0.6748
+   "entry": 0.33,
+   "last": 0.33,
+   "shares": 906.24,
+   "usd": 299.06,
+   "opened": "2026-12-05T15:27:40Z",
+   "epoch": 1796484460.3056235,
+   "end_ts": 1796484600,
+   "fair_up": 0.8812
+  },
+  "eth-updown-5m-1796484300": {
+   "kind": "sht",
+   "slug": "eth-updown-5m-1796484300",
+   "question": "Ethereum Up or Down - December 5, 10:25AM-10:30AM ET",
+   "series": "eth-updown-5m",
+   "outcome": "Up",
+   "strategy": "sht5",
+   "entry": 0.585,
+   "last": 0.585,
+   "shares": 104.38,
+   "usd": 61.06,
+   "opened": "2026-12-05T15:27:40Z",
+   "epoch": 1796484460.305634,
+   "end_ts": 1796484600,
+   "fair_up": 0.9683
   }
  },
  "closed": [
-  {
-   "question": "Solana Up or Down - December 4, 11:30PM-11:35PM ET",
-   "slug": "sol-updown-5m-1796445000",
-   "outcome": "Down",
-   "entry": 0.465,
-   "exit": 0.995,
-   "ret_pct": 113.77,
-   "strategy": "sht5",
-   "opened": "2026-12-05T04:32:45Z",
-   "closed": "2026-12-05T04:37:33Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
   {
    "question": "Bitcoin Up or Down - December 4, 11:30PM-11:35PM ET",
    "slug": "btc-updown-5m-1796445000",
@@ -3949,13 +3952,22 @@
    "closed": "2026-12-05T15:22:33Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Solana Up or Down - December 5, 10:20AM-10:25AM ET",
+   "slug": "sol-updown-5m-1796484000",
+   "outcome": "Up",
+   "entry": 0.525,
+   "exit": 1.0,
+   "ret_pct": 90.28,
+   "strategy": "sht5",
+   "opened": "2026-12-05T15:22:42Z",
+   "closed": "2026-12-05T15:27:31Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-03T00:15:18Z",
-   109147.76
-  ],
   [
    "2026-12-03T00:17:45Z",
    109719.56
@@ -9951,9 +9963,13 @@
   [
    "2026-12-05T15:25:12Z",
    317817.3
+  ],
+  [
+   "2026-12-05T15:27:43Z",
+   317880.68
   ]
  ],
- "runs": 2394,
+ "runs": 2395,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9963,11 +9979,6 @@
   "will-satoshi-move-any-bitcoin-in-2026": "2026-12-05T11:07:48Z"
  },
  "cal": [
-  {
-   "p": 0.8625,
-   "win": 0,
-   "tag": "sht5"
-  },
   {
    "p": 0.9062,
    "win": 1,
@@ -12462,21 +12473,26 @@
    "p": 0.7189,
    "win": 1,
    "tag": "sht5"
+  },
+  {
+   "p": 0.6748,
+   "win": 1,
+   "tag": "sht5"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 317817.3,
-  "cash": 317303.81,
-  "open": 3,
+  "equity": 317880.68,
+  "cash": 317077.27,
+  "open": 4,
   "trades": 300,
   "wins": 207,
   "winrate": 69.0,
-  "pnl_pct": 31681.73,
-  "updated": "2026-12-05T15:25:12Z",
-  "runs": 2394,
-  "sht_open": 3,
-  "sht_trades": 817,
-  "sht_pnl": 84904.82
+  "pnl_pct": 31688.07,
+  "updated": "2026-12-05T15:27:43Z",
+  "runs": 2395,
+  "sht_open": 4,
+  "sht_trades": 818,
+  "sht_pnl": 84968.2
  }
 }
