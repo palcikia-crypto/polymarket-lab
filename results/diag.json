@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05T00:17:30Z",
+ "updated": "2026-12-05T00:20:01Z",
  "probes": [
   {
    "url": "https://gamma-api.polymarket.com/markets?tag_id=21&closed=false&active=true&limit=3&order=volume24hr&ascending=false",
    "ok": true,
-   "ms": 91,
+   "ms": 215,
    "shape": "list[3]",
    "head": "[{\"id\":\"701502\",\"question\":\"Will Bitcoin dip to $45,000 by December 31, 2026?\",\"conditionId\":\"0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee\",\"slug\":\"will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-"
   },
   {
    "url": "https://gamma-api.polymarket.com/markets/701502/prices-history?interval=1w&fidelity=60",
    "ok": false,
-   "ms": 190,
+   "ms": 170,
    "error": "HTTP 404",
    "head": "404 page not found "
   },
   {
    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=5",
    "ok": true,
-   "ms": 734,
+   "ms": 936,
    "shape": "list[5]",
-   "head": "[[1796429580000,\"44624.50000000\",\"44863.70000000\",\"44500.00000000\",\"44738.40000000\",\"232.27908000\",1796429639999,\"10370859.04689270\",15056,\"82.29132000\",\"3676278.01475070\",\"0\"],[1796429640000,\"44738.41000000\",\"44899.00000000\",\"44719.95000000\",\"44764.53000000\",\"207.48570000\",1796429699999,\"9291370.52"
+   "head": "[[1796429760000,\"44893.84000000\",\"45297.92000000\",\"44813.67000000\",\"45251.21000000\",\"130.21554000\",1796429819999,\"5859361.83393770\",16341,\"70.37342000\",\"3166530.13569690\",\"0\"],[1796429820000,\"45251.20000000\",\"45400.21000000\",\"45105.74000000\",\"45279.32000000\",\"176.99145000\",1796429879999,\"8004970.182"
   },
   {
    "url": "https://clob.polymarket.com/book?token_id=696887692093928920937848797805364626915944327603376243678815198389225914368",
    "ok": true,
-   "ms": 204,
+   "ms": 191,
    "shape": "dict keys: market,asset_id,timestamp,hash,bids,asks,min_order_size,tick_size",
-   "head": "{\"market\":\"0x018a6ca92376cf15c7d7495fb6bfcf5f04000000000000000000000000000000\",\"asset_id\":\"696887692093928920937848797805364626915944327603376243678815198389225914368\",\"timestamp\":\"1796429835218\",\"hash\":\"f77390a34d2ff0a788f799337238bf0f38272479\",\"bids\":[{\"price\":\"0.01\",\"size\":\"96556.52\"},{\"price\":\"0"
+   "head": "{\"market\":\"0x018a6ca92376cf15c7d7495fb6bfcf5f04000000000000000000000000000000\",\"asset_id\":\"696887692093928920937848797805364626915944327603376243678815198389225914368\",\"timestamp\":\"1796429915286\",\"hash\":\"25d9bfec2412aea08cc48457cc08da1939e4a6ca\",\"bids\":[{\"price\":\"0.01\",\"size\":\"96556.52\"},{\"price\":\"0"
   },
   {
    "url": "https://gamma-api.polymarket.com/events?series_slug=btc-up-or-down-5m&closed=false&limit=5&order=endDate&ascending=false",
@@ -39,16 +39,16 @@
   {
    "url": "https://gamma-api.polymarket.com/public-search?q=Bitcoin%20Up%20or%20Down&limit_per_type=5",
    "ok": true,
-   "ms": 353,
+   "ms": 347,
    "shape": "dict keys: events,pagination",
    "head": "{\"events\":[{\"id\":\"334272\",\"ticker\":\"btc-updown-5m-1775181000\",\"slug\":\"btc-updown-5m-1775181000\",\"title\":\"Bitcoin Up or Down - April 2, 9:50PM-9:55PM ET\",\"description\":\"This market will resolve to \\\"Up\\\" if the Bitcoin price at the end of the time range specified in the title is greater than or equal"
   },
   {
    "url": "https://clob.polymarket.com/book?token_id=9894510651052373088408067031031513212801618531203062911959630395716258202132",
    "ok": true,
-   "ms": 191,
+   "ms": 178,
    "shape": "dict keys: market,asset_id,timestamp,hash,bids,asks,min_order_size,tick_size",
-   "head": "{\"market\":\"0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee\",\"asset_id\":\"9894510651052373088408067031031513212801618531203062911959630395716258202132\",\"timestamp\":\"1796429852671\",\"hash\":\"653238d5cedd47da01933b20a24f00e55deafe4b\",\"bids\":[{\"price\":\"0.001\",\"size\":\"1269266.03\"},{\"price"
+   "head": "{\"market\":\"0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee\",\"asset_id\":\"9894510651052373088408067031031513212801618531203062911959630395716258202132\",\"timestamp\":\"1796429992682\",\"hash\":\"79187e85864845b0eda9e54ed711da7e63a05700\",\"bids\":[{\"price\":\"0.001\",\"size\":\"1269266.03\"},{\"price"
   }
  ],
  "sample_market": {
@@ -138,7 +138,7 @@
   "spread": null,
   "gamma_price": "0.9995",
   "delta_ask_minus_gamma": null,
-  "bid_levels": 99,
+  "bid_levels": 100,
   "ask_levels": 0
  }
 }
