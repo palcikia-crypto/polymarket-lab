@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:15:13Z",
+ "updated": "2026-12-05T11:17:43Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.495,
    "liq": 22276,
    "accepting": true,
-   "fair_up": 0.5474,
-   "edge_up": 0.0424,
-   "edge_down": -0.0424,
-   "tau_s": 295
+   "fair_up": 0.2821,
+   "edge_up": -0.2229,
+   "edge_down": 0.2229,
+   "tau_s": 144
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.535,
    "liq": 8839,
    "accepting": true,
-   "fair_up": 0.5397,
-   "edge_up": 0.0747,
-   "edge_down": -0.0747,
-   "tau_s": 291
+   "fair_up": 0.3183,
+   "edge_up": -0.1467,
+   "edge_down": 0.1467,
+   "tau_s": 140
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.535,
    "liq": 3975,
    "accepting": true,
-   "fair_up": 0.5238,
-   "edge_up": 0.0588,
-   "edge_down": -0.0588,
-   "tau_s": 289
+   "fair_up": 0.3158,
+   "edge_up": -0.1492,
+   "edge_down": 0.1492,
+   "tau_s": 138
   },
   {
    "series": "btc-updown-15m",
@@ -68,10 +68,10 @@
    "p_down": 0.505,
    "liq": 11463,
    "accepting": true,
-   "fair_up": 0.5273,
-   "edge_up": 0.0323,
-   "edge_down": -0.0323,
-   "tau_s": 894
+   "fair_up": 0.3998,
+   "edge_up": -0.0952,
+   "edge_down": 0.0952,
+   "tau_s": 743
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1796469300,
    "end": 1796470200,
-   "p_up": 0.52,
-   "p_down": 0.48,
-   "liq": 8294,
+   "p_up": 0.36,
+   "p_down": 0.64,
+   "liq": 7224,
    "accepting": true,
-   "fair_up": 0.5228,
-   "edge_up": 0.0028,
-   "edge_down": -0.0028,
-   "tau_s": 890
+   "fair_up": 0.4183,
+   "edge_up": 0.0583,
+   "edge_down": -0.0583,
+   "tau_s": 739
   },
   {
    "series": "btc-updown-1h",
@@ -100,14 +100,14 @@
    "win_s": 3600,
    "start": 1796468400,
    "end": 1796472000,
-   "p_up": 0.38,
-   "p_down": 0.62,
-   "liq": 2657,
+   "p_up": 0.595,
+   "p_down": 0.405,
+   "liq": 5024,
    "accepting": true,
-   "fair_up": 0.5133,
-   "edge_up": 0.1333,
-   "edge_down": -0.1333,
-   "tau_s": 2692
+   "fair_up": 0.4326,
+   "edge_up": -0.1624,
+   "edge_down": 0.1624,
+   "tau_s": 2541
   }
  ],
  "cal": {
@@ -116,6 +116,32 @@
   "acc": 67.4
  },
  "settled": [
+  {
+   "question": "Bitcoin Up or Down - December 5, 6:10AM-6:15AM ET",
+   "slug": "btc-updown-5m-1796469000",
+   "outcome": "Up",
+   "entry": 0.82,
+   "exit": 0.9975,
+   "ret_pct": 21.53,
+   "strategy": "sht5",
+   "opened": "2026-12-05T11:12:41Z",
+   "closed": "2026-12-05T11:17:32Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 5, 6:00AM-6:15AM ET",
+   "slug": "btc-updown-15m-1796468400",
+   "outcome": "Down",
+   "entry": 0.42,
+   "exit": 0.005,
+   "ret_pct": -98.81,
+   "strategy": "sht15",
+   "opened": "2026-12-05T11:05:16Z",
+   "closed": "2026-12-05T11:17:32Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
   {
    "question": "Solana Up or Down - December 5, 6:05AM-6:10AM ET",
    "slug": "sol-updown-5m-1796468700",
@@ -245,32 +271,6 @@
    "closed": "2026-12-05T11:00:08Z",
    "invalid": false,
    "reason": "official market resolution, win"
-  },
-  {
-   "question": "Ethereum Up or Down - December 5, 5:50AM-5:55AM ET",
-   "slug": "eth-updown-5m-1796467800",
-   "outcome": "Up",
-   "entry": 0.475,
-   "exit": 0.005,
-   "ret_pct": -98.95,
-   "strategy": "sht5",
-   "opened": "2026-12-05T10:52:41Z",
-   "closed": "2026-12-05T10:57:30Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Solana Up or Down - December 5, 5:45AM-5:50AM ET",
-   "slug": "sol-updown-5m-1796467500",
-   "outcome": "Up",
-   "entry": 0.34,
-   "exit": 0.0005,
-   "ret_pct": -99.85,
-   "strategy": "sht5",
-   "opened": "2026-12-05T10:47:43Z",
-   "closed": "2026-12-05T10:52:32Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
   }
  ]
 }
