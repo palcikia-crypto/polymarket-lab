@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:46:31Z",
+ "updated": "2026-12-06T23:49:12Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.525,
    "liq": 21911,
    "accepting": true,
-   "fair_up": 0.5996,
-   "edge_up": 0.1246,
-   "edge_down": -0.1246,
-   "tau_s": 217
+   "fair_up": 0.98,
+   "edge_up": 0.505,
+   "edge_down": -0.505,
+   "tau_s": 58
   },
   {
    "series": "eth-updown-5m",
@@ -28,14 +28,14 @@
    "win_s": 300,
    "start": 1796600700,
    "end": 1796601000,
-   "p_up": 0.925,
-   "p_down": 0.075,
-   "liq": 7765,
+   "p_up": 0.935,
+   "p_down": 0.065,
+   "liq": 3706,
    "accepting": true,
-   "fair_up": 0.555,
-   "edge_up": -0.37,
-   "edge_down": 0.37,
-   "tau_s": 215
+   "fair_up": 0.98,
+   "edge_up": 0.045,
+   "edge_down": -0.045,
+   "tau_s": 54
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.525,
    "liq": 4376,
    "accepting": true,
-   "fair_up": 0.5732,
-   "edge_up": 0.0982,
-   "edge_down": -0.0982,
-   "tau_s": 213
+   "fair_up": 0.98,
+   "edge_up": 0.505,
+   "edge_down": -0.505,
+   "tau_s": 51
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1796600700,
    "end": 1796601600,
-   "p_up": 0.565,
-   "p_down": 0.435,
-   "liq": 12590,
+   "p_up": 0.785,
+   "p_down": 0.215,
+   "liq": 9517,
    "accepting": true,
-   "fair_up": 0.5518,
-   "edge_up": -0.0132,
-   "edge_down": 0.0132,
-   "tau_s": 816
+   "fair_up": 0.7515,
+   "edge_up": -0.0335,
+   "edge_down": 0.0335,
+   "tau_s": 656
   },
   {
    "series": "btc-updown-1h",
@@ -89,7 +89,7 @@
    "fair_up": 0.98,
    "edge_up": 0.001,
    "edge_down": -0.001,
-   "tau_s": 815
+   "tau_s": 655
   },
   {
    "series": "eth-updown-15m",
@@ -100,22 +100,48 @@
    "win_s": 900,
    "start": 1796600700,
    "end": 1796601600,
-   "p_up": 0.485,
-   "p_down": 0.515,
-   "liq": 7829,
+   "p_up": 0.755,
+   "p_down": 0.245,
+   "liq": 4142,
    "accepting": true,
-   "fair_up": 0.5283,
-   "edge_up": 0.0433,
-   "edge_down": -0.0433,
-   "tau_s": 814
+   "fair_up": 0.7334,
+   "edge_up": -0.0216,
+   "edge_down": 0.0216,
+   "tau_s": 652
   }
  ],
  "cal": {
   "n": 500,
   "brier": 0.1836,
-  "acc": 63.8
+  "acc": 64.0
  },
  "settled": [
+  {
+   "question": "Bitcoin Up or Down - December 6, 6:40PM-6:45PM ET",
+   "slug": "btc-updown-5m-1796600400",
+   "outcome": "Up",
+   "entry": 0.46,
+   "exit": 0.995,
+   "ret_pct": 116.09,
+   "strategy": "sht5",
+   "opened": "2026-12-06T23:41:14Z",
+   "closed": "2026-12-06T23:48:57Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 6, 6:30PM-6:45PM ET",
+   "slug": "btc-updown-15m-1796599800",
+   "outcome": "Down",
+   "entry": 0.51,
+   "exit": 1.0,
+   "ret_pct": 95.88,
+   "strategy": "sht15",
+   "opened": "2026-12-06T23:33:32Z",
+   "closed": "2026-12-06T23:48:56Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Ethereum Up or Down - December 6, 6:30PM-6:35PM ET",
    "slug": "eth-updown-5m-1796599800",
@@ -245,32 +271,6 @@
    "closed": "2026-12-06T23:17:50Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 6, 6:00PM-6:15PM ET",
-   "slug": "eth-updown-15m-1796598000",
-   "outcome": "Up",
-   "entry": 0.645,
-   "exit": 0.9995,
-   "ret_pct": 54.81,
-   "strategy": "sht15",
-   "opened": "2026-12-06T23:05:12Z",
-   "closed": "2026-12-06T23:17:50Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 6, 6:00PM-6:15PM ET",
-   "slug": "btc-updown-15m-1796598000",
-   "outcome": "Up",
-   "entry": 0.72,
-   "exit": 0.9995,
-   "ret_pct": 38.68,
-   "strategy": "sht15",
-   "opened": "2026-12-06T23:05:12Z",
-   "closed": "2026-12-06T23:17:49Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
   }
  ]
 }
