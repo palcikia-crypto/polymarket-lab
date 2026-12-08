@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:30:33Z",
+ "updated": "2026-12-08T19:33:10Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.505,
    "liq": 34464,
    "accepting": true,
-   "fair_up": 0.5378,
-   "edge_up": 0.0428,
-   "edge_down": -0.0428,
-   "tau_s": 274
+   "fair_up": 0.6532,
+   "edge_up": 0.1582,
+   "edge_down": -0.1582,
+   "tau_s": 117
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.505,
    "liq": 11229,
    "accepting": true,
-   "fair_up": 0.5239,
-   "edge_up": 0.0289,
-   "edge_down": -0.0289,
-   "tau_s": 271
+   "fair_up": 0.3599,
+   "edge_up": -0.1351,
+   "edge_down": 0.1351,
+   "tau_s": 114
   },
   {
    "series": "sol-updown-5m",
@@ -53,7 +53,7 @@
    "fair_up": 0.51,
    "edge_up": -0.09,
    "edge_down": 0.09,
-   "tau_s": 269
+   "tau_s": 112
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1796758200,
    "end": 1796759100,
-   "p_up": 0.485,
-   "p_down": 0.515,
-   "liq": 17859,
+   "p_up": 0.545,
+   "p_down": 0.455,
+   "liq": 15162,
    "accepting": true,
-   "fair_up": 0.5212,
-   "edge_up": 0.0362,
-   "edge_down": -0.0362,
-   "tau_s": 873
+   "fair_up": 0.5635,
+   "edge_up": 0.0185,
+   "edge_down": -0.0185,
+   "tau_s": 716
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1796758200,
    "end": 1796759100,
-   "p_up": 0.495,
-   "p_down": 0.505,
-   "liq": 9714,
+   "p_up": 0.39,
+   "p_down": 0.61,
+   "liq": 4618,
    "accepting": true,
-   "fair_up": 0.5233,
-   "edge_up": 0.0283,
-   "edge_down": -0.0283,
-   "tau_s": 870
+   "fair_up": 0.4428,
+   "edge_up": 0.0528,
+   "edge_down": -0.0528,
+   "tau_s": 713
   },
   {
    "series": "btc-updown-1h",
@@ -100,14 +100,14 @@
    "win_s": 3600,
    "start": 1796756400,
    "end": 1796760000,
-   "p_up": 0.335,
-   "p_down": 0.665,
-   "liq": 7688,
+   "p_up": 0.305,
+   "p_down": 0.695,
+   "liq": 7337,
    "accepting": true,
-   "fair_up": 0.3227,
-   "edge_up": -0.0123,
-   "edge_down": 0.0123,
-   "tau_s": 1772
+   "fair_up": 0.3387,
+   "edge_up": 0.0337,
+   "edge_down": -0.0337,
+   "tau_s": 1615
   }
  ],
  "cal": {
@@ -116,6 +116,32 @@
   "acc": 66.6
  },
  "settled": [
+  {
+   "question": "Ethereum Up or Down - December 8, 2:15PM-2:30PM ET",
+   "slug": "eth-updown-15m-1796757300",
+   "outcome": "Down",
+   "entry": 0.37,
+   "exit": 1.0,
+   "ret_pct": 170.0,
+   "strategy": "sht15",
+   "opened": "2026-12-08T19:27:57Z",
+   "closed": "2026-12-08T19:32:59Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 8, 2:25PM-2:30PM ET",
+   "slug": "btc-updown-5m-1796757900",
+   "outcome": "Up",
+   "entry": 0.345,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht5",
+   "opened": "2026-12-08T19:27:57Z",
+   "closed": "2026-12-08T19:32:58Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
+  },
   {
    "question": "Ethereum Up or Down - December 8, 2:20PM-2:25PM ET",
    "slug": "eth-updown-5m-1796757600",
@@ -243,32 +269,6 @@
    "strategy": "sht5",
    "opened": "2026-12-08T19:01:28Z",
    "closed": "2026-12-08T19:09:27Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 8, 1:45PM-2:00PM ET",
-   "slug": "eth-updown-15m-1796755500",
-   "outcome": "Up",
-   "entry": 0.5,
-   "exit": 1.0,
-   "ret_pct": 99.8,
-   "strategy": "sht15",
-   "opened": "2026-12-08T18:48:19Z",
-   "closed": "2026-12-08T19:03:52Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 8, 1:45PM-2:00PM ET",
-   "slug": "btc-updown-15m-1796755500",
-   "outcome": "Down",
-   "entry": 0.46,
-   "exit": 0.005,
-   "ret_pct": -98.91,
-   "strategy": "sht15",
-   "opened": "2026-12-08T18:48:19Z",
-   "closed": "2026-12-08T19:03:51Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
   }
