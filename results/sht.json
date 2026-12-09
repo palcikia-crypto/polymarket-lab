@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:11:57Z",
+ "updated": "2026-12-09T07:14:41Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -17,79 +17,7 @@
    "fair_up": 0.02,
    "edge_up": -0.145,
    "edge_down": 0.145,
-   "tau_s": 190
-  },
-  {
-   "series": "btc-updown-15m",
-   "tag": "sht15",
-   "slug": "btc-updown-15m-1796799600",
-   "title": "Bitcoin Up or Down - December 9, 2:00AM-2:15AM ET",
-   "sym": "BTCUSDT",
-   "win_s": 900,
-   "start": 1796799600,
-   "end": 1796800500,
-   "p_up": 0.998,
-   "p_down": 0.002,
-   "liq": 21161,
-   "accepting": true,
-   "fair_up": 0.98,
-   "edge_up": -0.018,
-   "edge_down": 0.018,
-   "tau_s": 189
-  },
-  {
-   "series": "eth-updown-5m",
-   "tag": "sht5",
-   "slug": "eth-updown-5m-1796800200",
-   "title": "Ethereum Up or Down - December 9, 2:10AM-2:15AM ET",
-   "sym": "ETHUSDT",
-   "win_s": 300,
-   "start": 1796800200,
-   "end": 1796800500,
-   "p_up": 0.075,
-   "p_down": 0.925,
-   "liq": 2687,
-   "accepting": true,
-   "fair_up": 0.02,
-   "edge_up": -0.055,
-   "edge_down": 0.055,
-   "tau_s": 187
-  },
-  {
-   "series": "eth-updown-15m",
-   "tag": "sht15",
-   "slug": "eth-updown-15m-1796799600",
-   "title": "Ethereum Up or Down - December 9, 2:00AM-2:15AM ET",
-   "sym": "ETHUSDT",
-   "win_s": 900,
-   "start": 1796799600,
-   "end": 1796800500,
-   "p_up": 0.996,
-   "p_down": 0.004,
-   "liq": 4287,
-   "accepting": true,
-   "fair_up": 0.98,
-   "edge_up": -0.016,
-   "edge_down": 0.016,
-   "tau_s": 186
-  },
-  {
-   "series": "sol-updown-5m",
-   "tag": "sht5",
-   "slug": "sol-updown-5m-1796800200",
-   "title": "Solana Up or Down - December 9, 2:10AM-2:15AM ET",
-   "sym": "SOLUSDT",
-   "win_s": 300,
-   "start": 1796800200,
-   "end": 1796800500,
-   "p_up": 0.185,
-   "p_down": 0.815,
-   "liq": 2607,
-   "accepting": true,
-   "fair_up": 0.02,
-   "edge_up": -0.165,
-   "edge_down": 0.165,
-   "tau_s": 185
+   "tau_s": 31
   },
   {
    "series": "btc-updown-1h",
@@ -104,18 +32,44 @@
    "p_down": 0.065,
    "liq": 6578,
    "accepting": true,
-   "fair_up": 0.9795,
-   "edge_up": 0.0445,
-   "edge_down": -0.0445,
-   "tau_s": 2888
+   "fair_up": 0.9766,
+   "edge_up": 0.0416,
+   "edge_down": -0.0416,
+   "tau_s": 2727
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1955,
+  "brier": 0.1948,
   "acc": 65.8
  },
  "settled": [
+  {
+   "question": "Solana Up or Down - December 9, 2:05AM-2:10AM ET",
+   "slug": "sol-updown-5m-1796799900",
+   "outcome": "Up",
+   "entry": 0.475,
+   "exit": 1.0,
+   "ret_pct": 110.32,
+   "strategy": "sht5",
+   "opened": "2026-12-09T07:06:36Z",
+   "closed": "2026-12-09T07:14:23Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 9, 2:05AM-2:10AM ET",
+   "slug": "btc-updown-5m-1796799900",
+   "outcome": "Up",
+   "entry": 0.67,
+   "exit": 1.0,
+   "ret_pct": 49.1,
+   "strategy": "sht5",
+   "opened": "2026-12-09T07:06:36Z",
+   "closed": "2026-12-09T07:14:23Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Bitcoin Up or Down - December 9, 1:45AM-2:00AM ET",
    "slug": "btc-updown-15m-1796798700",
@@ -245,32 +199,6 @@
    "closed": "2026-12-09T06:47:53Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Solana Up or Down - December 9, 1:35AM-1:40AM ET",
-   "slug": "sol-updown-5m-1796798100",
-   "outcome": "Down",
-   "entry": 0.525,
-   "exit": 0.9995,
-   "ret_pct": 90.19,
-   "strategy": "sht5",
-   "opened": "2026-12-09T06:37:33Z",
-   "closed": "2026-12-09T06:42:41Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 9, 1:35AM-1:40AM ET",
-   "slug": "btc-updown-5m-1796798100",
-   "outcome": "Up",
-   "entry": 0.3,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht5",
-   "opened": "2026-12-09T06:37:33Z",
-   "closed": "2026-12-09T06:42:41Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
   }
  ]
 }
