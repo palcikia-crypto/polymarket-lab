@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:06:54Z",
+ "updated": "2026-12-09T20:09:36Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.505,
    "liq": 29257,
    "accepting": true,
-   "fair_up": 0.9746,
-   "edge_up": 0.4796,
-   "edge_down": -0.4796,
-   "tau_s": 194
+   "fair_up": 0.9394,
+   "edge_up": 0.4444,
+   "edge_down": -0.4444,
+   "tau_s": 33
   },
   {
    "series": "eth-updown-5m",
@@ -32,28 +32,10 @@
    "p_down": 0.425,
    "liq": 8075,
    "accepting": true,
-   "fair_up": 0.8778,
-   "edge_up": 0.3028,
-   "edge_down": -0.3028,
-   "tau_s": 192
-  },
-  {
-   "series": "sol-updown-5m",
-   "tag": "sht5",
-   "slug": "sol-updown-5m-1796846700",
-   "title": "Solana Up or Down - December 9, 3:05PM-3:10PM ET",
-   "sym": "SOLUSDT",
-   "win_s": 300,
-   "start": 1796846700,
-   "end": 1796847000,
-   "p_up": 0.48,
-   "p_down": 0.52,
-   "liq": 4992,
-   "accepting": true,
-   "fair_up": 0.941,
-   "edge_up": 0.461,
-   "edge_down": -0.461,
-   "tau_s": 190
+   "fair_up": 0.0652,
+   "edge_up": -0.5098,
+   "edge_down": 0.5098,
+   "tau_s": 30
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +46,14 @@
    "win_s": 900,
    "start": 1796846400,
    "end": 1796847300,
-   "p_up": 0.36,
-   "p_down": 0.64,
-   "liq": 6569,
+   "p_up": 0.895,
+   "p_down": 0.105,
+   "liq": 9768,
    "accepting": true,
-   "fair_up": 0.957,
-   "edge_up": 0.597,
-   "edge_down": -0.597,
-   "tau_s": 493
+   "fair_up": 0.8608,
+   "edge_up": -0.0342,
+   "edge_down": 0.0342,
+   "tau_s": 331
   },
   {
    "series": "eth-updown-15m",
@@ -86,10 +68,10 @@
    "p_down": 0.255,
    "liq": 4087,
    "accepting": true,
-   "fair_up": 0.9095,
-   "edge_up": 0.1645,
-   "edge_down": -0.1645,
-   "tau_s": 491
+   "fair_up": 0.6084,
+   "edge_up": -0.1366,
+   "edge_down": 0.1366,
+   "tau_s": 328
   },
   {
    "series": "btc-updown-1h",
@@ -104,18 +86,44 @@
    "p_down": 0.475,
    "liq": 4603,
    "accepting": true,
-   "fair_up": 0.7502,
-   "edge_up": 0.2252,
-   "edge_down": -0.2252,
-   "tau_s": 3193
+   "fair_up": 0.6401,
+   "edge_up": 0.1151,
+   "edge_down": -0.1151,
+   "tau_s": 3031
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1912,
-  "acc": 67.8
+  "brier": 0.1922,
+  "acc": 67.6
  },
  "settled": [
+  {
+   "question": "Solana Up or Down - December 9, 3:00PM-3:05PM ET",
+   "slug": "sol-updown-5m-1796846400",
+   "outcome": "Down",
+   "entry": 0.685,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht5",
+   "opened": "2026-12-09T20:01:24Z",
+   "closed": "2026-12-09T20:09:22Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
+  },
+  {
+   "question": "Ethereum Up or Down - December 9, 3:00PM-3:05PM ET",
+   "slug": "eth-updown-5m-1796846400",
+   "outcome": "Down",
+   "entry": 0.615,
+   "exit": 0.005,
+   "ret_pct": -99.19,
+   "strategy": "sht5",
+   "opened": "2026-12-09T20:01:24Z",
+   "closed": "2026-12-09T20:09:22Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
   {
    "question": "Ethereum Up or Down - December 9, 2:45PM-3:00PM ET",
    "slug": "eth-updown-15m-1796845500",
@@ -245,32 +253,6 @@
    "closed": "2026-12-09T19:42:28Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 9, 2:25PM-2:30PM ET",
-   "slug": "eth-updown-5m-1796844300",
-   "outcome": "Up",
-   "entry": 0.69,
-   "exit": 0.005,
-   "ret_pct": -99.28,
-   "strategy": "sht5",
-   "opened": "2026-12-09T19:26:25Z",
-   "closed": "2026-12-09T19:34:30Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 9, 2:15PM-2:30PM ET",
-   "slug": "eth-updown-15m-1796843700",
-   "outcome": "Down",
-   "entry": 0.41,
-   "exit": 0.995,
-   "ret_pct": 142.44,
-   "strategy": "sht15",
-   "opened": "2026-12-09T19:23:54Z",
-   "closed": "2026-12-09T19:34:29Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
   }
  ]
 }
