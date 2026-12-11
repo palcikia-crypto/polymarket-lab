@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T07:54:55Z",
+ "updated": "2026-12-11T07:57:33Z",
  "live": [
+  {
+   "series": "btc-updown-5m",
+   "tag": "sht5",
+   "slug": "btc-updown-5m-1796975700",
+   "title": "Bitcoin Up or Down - December 11, 2:55AM-3:00AM ET",
+   "sym": "BTCUSDT",
+   "win_s": 300,
+   "start": 1796975700,
+   "end": 1796976000,
+   "p_up": 0.665,
+   "p_down": 0.335,
+   "liq": 33752,
+   "accepting": true,
+   "fair_up": 0.6163,
+   "edge_up": -0.0487,
+   "edge_down": 0.0487,
+   "tau_s": 154
+  },
   {
    "series": "btc-updown-15m",
    "tag": "sht15",
@@ -10,14 +28,14 @@
    "win_s": 900,
    "start": 1796975100,
    "end": 1796976000,
-   "p_up": 0.045,
-   "p_down": 0.955,
-   "liq": 20347,
+   "p_up": 0.0015,
+   "p_down": 0.9985,
+   "liq": 20861,
    "accepting": true,
    "fair_up": 0.02,
-   "edge_up": -0.025,
-   "edge_down": 0.025,
-   "tau_s": 312
+   "edge_up": 0.0185,
+   "edge_down": -0.0185,
+   "tau_s": 153
   },
   {
    "series": "btc-updown-1h",
@@ -35,7 +53,25 @@
    "fair_up": 0.02,
    "edge_up": 0.0195,
    "edge_down": -0.0195,
-   "tau_s": 311
+   "tau_s": 153
+  },
+  {
+   "series": "eth-updown-5m",
+   "tag": "sht5",
+   "slug": "eth-updown-5m-1796975700",
+   "title": "Ethereum Up or Down - December 11, 2:55AM-3:00AM ET",
+   "sym": "ETHUSDT",
+   "win_s": 300,
+   "start": 1796975700,
+   "end": 1796976000,
+   "p_up": 0.84,
+   "p_down": 0.16,
+   "liq": 10825,
+   "accepting": true,
+   "fair_up": 0.8073,
+   "edge_up": -0.0327,
+   "edge_down": 0.0327,
+   "tau_s": 152
   },
   {
    "series": "eth-updown-15m",
@@ -46,22 +82,53 @@
    "win_s": 900,
    "start": 1796975100,
    "end": 1796976000,
-   "p_up": 0.025,
-   "p_down": 0.975,
-   "liq": 5257,
+   "p_up": 0.015,
+   "p_down": 0.985,
+   "liq": 5375,
    "accepting": true,
-   "fair_up": 0.02,
-   "edge_up": -0.005,
-   "edge_down": 0.005,
-   "tau_s": 309
+   "fair_up": 0.0375,
+   "edge_up": 0.0225,
+   "edge_down": -0.0225,
+   "tau_s": 151
+  },
+  {
+   "series": "sol-updown-5m",
+   "tag": "sht5",
+   "slug": "sol-updown-5m-1796975700",
+   "title": "Solana Up or Down - December 11, 2:55AM-3:00AM ET",
+   "sym": "SOLUSDT",
+   "win_s": 300,
+   "start": 1796975700,
+   "end": 1796976000,
+   "p_up": 0.845,
+   "p_down": 0.155,
+   "liq": 5772,
+   "accepting": true,
+   "fair_up": 0.5471,
+   "edge_up": -0.2979,
+   "edge_down": 0.2979,
+   "tau_s": 150
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1867,
+  "brier": 0.1866,
   "acc": 66.2
  },
  "settled": [
+  {
+   "question": "Bitcoin Up or Down - December 11, 2:50AM-2:55AM ET",
+   "slug": "btc-updown-5m-1796975400",
+   "outcome": "Down",
+   "entry": 0.49,
+   "exit": 1.0,
+   "ret_pct": 103.88,
+   "strategy": "sht5",
+   "opened": "2026-12-11T07:52:09Z",
+   "closed": "2026-12-11T07:57:22Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Bitcoin Up or Down - December 11, 2:45AM-2:50AM ET",
    "slug": "btc-updown-5m-1796975100",
@@ -204,19 +271,6 @@
    "closed": "2026-12-11T07:27:53Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Solana Up or Down - December 11, 2:15AM-2:20AM ET",
-   "slug": "sol-updown-5m-1796973300",
-   "outcome": "Down",
-   "entry": 0.53,
-   "exit": 0.995,
-   "ret_pct": 87.55,
-   "strategy": "sht5",
-   "opened": "2026-12-11T07:17:19Z",
-   "closed": "2026-12-11T07:22:34Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
   }
  ]
 }
