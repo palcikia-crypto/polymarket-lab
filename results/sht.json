@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:20:37Z",
+ "updated": "2026-12-11T13:23:24Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.585,
    "liq": 26896,
    "accepting": true,
-   "fair_up": 0.4323,
-   "edge_up": 0.0173,
-   "edge_down": -0.0173,
-   "tau_s": 270
+   "fair_up": 0.1973,
+   "edge_up": -0.2177,
+   "edge_down": 0.2177,
+   "tau_s": 107
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.655,
    "liq": 7142,
    "accepting": true,
-   "fair_up": 0.4554,
-   "edge_up": 0.1104,
-   "edge_down": -0.1104,
-   "tau_s": 266
+   "fair_up": 0.1809,
+   "edge_up": -0.1641,
+   "edge_down": 0.1641,
+   "tau_s": 102
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.735,
    "liq": 4357,
    "accepting": true,
-   "fair_up": 0.5696,
-   "edge_up": 0.3046,
-   "edge_down": -0.3046,
-   "tau_s": 264
+   "fair_up": 0.2363,
+   "edge_up": -0.0287,
+   "edge_down": 0.0287,
+   "tau_s": 98
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1796994900,
    "end": 1796995800,
-   "p_up": 0.425,
-   "p_down": 0.575,
-   "liq": 20102,
+   "p_up": 0.665,
+   "p_down": 0.335,
+   "liq": 13458,
    "accepting": true,
-   "fair_up": 0.6508,
-   "edge_up": 0.2258,
-   "edge_down": -0.2258,
-   "tau_s": 569
+   "fair_up": 0.5641,
+   "edge_up": -0.1009,
+   "edge_down": 0.1009,
+   "tau_s": 404
   },
   {
    "series": "eth-updown-15m",
@@ -86,10 +86,10 @@
    "p_down": 0.6,
    "liq": 2614,
    "accepting": true,
-   "fair_up": 0.4016,
-   "edge_up": 0.0016,
-   "edge_down": -0.0016,
-   "tau_s": 565
+   "fair_up": 0.2527,
+   "edge_up": -0.1473,
+   "edge_down": 0.1473,
+   "tau_s": 399
   },
   {
    "series": "btc-updown-1h",
@@ -100,14 +100,14 @@
    "win_s": 3600,
    "start": 1796994000,
    "end": 1796997600,
-   "p_up": 0.495,
-   "p_down": 0.505,
-   "liq": 7747,
+   "p_up": 0.605,
+   "p_down": 0.395,
+   "liq": 7074,
    "accepting": true,
-   "fair_up": 0.5755,
-   "edge_up": 0.0805,
-   "edge_down": -0.0805,
-   "tau_s": 2368
+   "fair_up": 0.5277,
+   "edge_up": -0.0773,
+   "edge_down": 0.0773,
+   "tau_s": 2203
   }
  ],
  "cal": {
@@ -116,6 +116,32 @@
   "acc": 64.2
  },
  "settled": [
+  {
+   "question": "Ethereum Up or Down - December 11, 8:15AM-8:20AM ET",
+   "slug": "eth-updown-5m-1796994900",
+   "outcome": "Up",
+   "entry": 0.29,
+   "exit": 0.995,
+   "ret_pct": 242.76,
+   "strategy": "sht5",
+   "opened": "2026-12-11T13:17:49Z",
+   "closed": "2026-12-11T13:23:08Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 11, 8:15AM-8:20AM ET",
+   "slug": "btc-updown-5m-1796994900",
+   "outcome": "Down",
+   "entry": 0.33,
+   "exit": 0.005,
+   "ret_pct": -98.49,
+   "strategy": "sht5",
+   "opened": "2026-12-11T13:17:49Z",
+   "closed": "2026-12-11T13:23:08Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
   {
    "question": "Bitcoin Up or Down - December 11, 8:00AM-8:15AM ET",
    "slug": "btc-updown-15m-1796994000",
@@ -243,32 +269,6 @@
    "strategy": "sht5",
    "opened": "2026-12-11T12:53:03Z",
    "closed": "2026-12-11T12:58:24Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 11, 7:50AM-7:55AM ET",
-   "slug": "eth-updown-5m-1796993400",
-   "outcome": "Up",
-   "entry": 0.44,
-   "exit": 0.995,
-   "ret_pct": 125.91,
-   "strategy": "sht5",
-   "opened": "2026-12-11T12:53:03Z",
-   "closed": "2026-12-11T12:58:24Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Solana Up or Down - December 11, 7:45AM-7:50AM ET",
-   "slug": "sol-updown-5m-1796993100",
-   "outcome": "Up",
-   "entry": 0.485,
-   "exit": 0.995,
-   "ret_pct": 104.95,
-   "strategy": "sht5",
-   "opened": "2026-12-11T12:47:46Z",
-   "closed": "2026-12-11T12:52:57Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
   }
