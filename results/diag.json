@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-12T23:16:46Z",
+ "updated": "2026-12-12T23:19:33Z",
  "probes": [
   {
    "url": "https://gamma-api.polymarket.com/markets?tag_id=21&closed=false&active=true&limit=3&order=volume24hr&ascending=false",
    "ok": true,
-   "ms": 433,
+   "ms": 224,
    "shape": "list[3]",
    "head": "[{\"id\":\"7638252\",\"question\":\"Will the price of Ethereum be above $1,500 on December 13?\",\"conditionId\":\"0x01709aa026cb20c65bfeb4ee43b4adf432000000000000000000000000000000\",\"slug\":\"ethereum-above-1500-on-december-13-2026\",\"resolutionSource\":\"https://www.binance.com/en/trade/ETH_USDT\",\"endDate\":\"2026-"
   },
   {
    "url": "https://gamma-api.polymarket.com/markets/7638252/prices-history?interval=1w&fidelity=60",
    "ok": false,
-   "ms": 165,
+   "ms": 173,
    "error": "HTTP 404",
    "head": "404 page not found "
   },
@@ -20,7 +20,14 @@
    "ok": true,
    "ms": 436,
    "shape": "list[5]",
-   "head": "[[1797117120000,\"47641.03000000\",\"47664.42000000\",\"47577.09000000\",\"47646.48000000\",\"16.49104000\",1797117179999,\"785218.84298230\",10271,\"7.28414000\",\"346773.28630520\",\"0\"],[1797117180000,\"47646.48000000\",\"47648.43000000\",\"47458.81000000\",\"47484.81000000\",\"159.99513000\",1797117239999,\"7608638.1234567"
+   "head": "[[1797117300000,\"47512.99000000\",\"47547.34000000\",\"47425.86000000\",\"47463.61000000\",\"34.47949000\",1797117359999,\"1636965.92112230\",9691,\"17.08911000\",\"811134.71121650\",\"0\"],[1797117360000,\"47463.61000000\",\"47527.20000000\",\"47410.17000000\",\"47526.35000000\",\"23.08859000\",1797117419999,\"1096360.0202684"
+  },
+  {
+   "url": "https://clob.polymarket.com/book?token_id=760355076709349395805979878316855075759485625381271343258255299835628355584",
+   "ok": true,
+   "ms": 170,
+   "shape": "dict keys: market,asset_id,timestamp,hash,bids,asks,min_order_size,tick_size",
+   "head": "{\"market\":\"0x01ae588145b9dc2a2ddf2ca9edac4ac573000000000000000000000000000000\",\"asset_id\":\"760355076709349395805979878316855075759485625381271343258255299835628355584\",\"timestamp\":\"1797117446984\",\"hash\":\"e34ab773613250dfd82d1435249abab84ce636a7\",\"bids\":[{\"price\":\"0.01\",\"size\":\"98201.41\"},{\"price\":\"0"
   },
   {
    "url": "https://gamma-api.polymarket.com/events?series_slug=btc-up-or-down-5m&closed=false&limit=5&order=endDate&ascending=false",
@@ -32,22 +39,22 @@
   {
    "url": "https://gamma-api.polymarket.com/public-search?q=Bitcoin%20Up%20or%20Down&limit_per_type=5",
    "ok": true,
-   "ms": 210,
+   "ms": 1061,
    "shape": "dict keys: events,pagination",
    "head": "{\"events\":[{\"id\":\"334272\",\"ticker\":\"btc-updown-5m-1775181000\",\"slug\":\"btc-updown-5m-1775181000\",\"title\":\"Bitcoin Up or Down - April 2, 9:50PM-9:55PM ET\",\"description\":\"This market will resolve to \\\"Up\\\" if the Bitcoin price at the end of the time range specified in the title is greater than or equal"
   },
   {
    "url": "https://clob.polymarket.com/book?token_id=651266906452747031040779343241806644611937277513109087954278521447288668160",
    "ok": true,
-   "ms": 223,
+   "ms": 200,
    "shape": "dict keys: market,asset_id,timestamp,hash,bids,asks,min_order_size,tick_size",
-   "head": "{\"market\":\"0x01709aa026cb20c65bfeb4ee43b4adf432000000000000000000000000000000\",\"asset_id\":\"651266906452747031040779343241806644611937277513109087954278521447288668160\",\"timestamp\":\"1797117406349\",\"hash\":\"e80337e11c1157a41bbe32df6c5d471973816620\",\"bids\":[{\"price\":\"0.01\",\"size\":\"712.22\"},{\"price\":\"0.0"
+   "head": "{\"market\":\"0x01709aa026cb20c65bfeb4ee43b4adf432000000000000000000000000000000\",\"asset_id\":\"651266906452747031040779343241806644611937277513109087954278521447288668160\",\"timestamp\":\"1797117576157\",\"hash\":\"3e04f474a3399f446a3ce61498b36b426dde7e0a\",\"bids\":[{\"price\":\"0.01\",\"size\":\"372.22\"},{\"price\":\"0.0"
   }
  ],
  "sample_market": {
   "id": "7638252",
   "slug": "ethereum-above-1500-on-december-13-2026",
-  "outcomePrices": "[\"0.095\", \"0.905\"]",
+  "outcomePrices": "[\"0.09\", \"0.91\"]",
   "clobTokenIds": "[\"651266906452747031040779343241806644611937277513109087954278521447288668160\", \"651266906452747031040779343241806644611937277513109087954278521447288668161\"]",
   "acceptingOrders": true
  },
@@ -57,7 +64,7 @@
    "endDate": "2026-12-13T23:20:00Z",
    "closed": false,
    "active": true,
-   "outcomePrices": null
+   "outcomePrices": "[\"0.5\", \"0.5\"]"
   },
   {
    "slug": "btc-updown-5m-1797203400",
@@ -88,6 +95,16 @@
    "outcomePrices": "[\"0.5\", \"0.5\"]"
   }
  ],
+ "sht_book_vs_gamma": {
+  "slug": "btc-updown-5m-1797203700",
+  "best_bid": 0.49,
+  "best_ask": 0.51,
+  "spread": 0.02,
+  "gamma_up": 0.5,
+  "delta_ask_minus_gamma": 0.01,
+  "bid_levels": 38,
+  "ask_levels": 38
+ },
  "search_events": [
   {
    "slug": "btc-updown-5m-1775181000",
@@ -116,12 +133,12 @@
   }
  ],
  "book_vs_gamma": {
-  "best_bid": 0.08,
+  "best_bid": 0.1,
   "best_ask": 0.11,
-  "spread": 0.03,
-  "gamma_price": "0.095",
-  "delta_ask_minus_gamma": 0.015,
-  "bid_levels": 8,
+  "spread": 0.01,
+  "gamma_price": "0.09",
+  "delta_ask_minus_gamma": 0.02,
+  "bid_levels": 10,
   "ask_levels": 40
  }
 }
