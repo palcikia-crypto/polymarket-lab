@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:20:14Z",
+ "updated": "2026-12-12T09:22:54Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.515,
    "liq": 28810,
    "accepting": true,
-   "fair_up": 0.463,
-   "edge_up": -0.022,
-   "edge_down": 0.022,
-   "tau_s": 295
+   "fair_up": 0.8368,
+   "edge_up": 0.3518,
+   "edge_down": -0.3518,
+   "tau_s": 133
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.53,
    "liq": 9806,
    "accepting": true,
-   "fair_up": 0.4719,
-   "edge_up": 0.0019,
-   "edge_down": -0.0019,
-   "tau_s": 291
+   "fair_up": 0.7273,
+   "edge_up": 0.2573,
+   "edge_down": -0.2573,
+   "tau_s": 130
   },
   {
    "series": "sol-updown-5m",
@@ -46,14 +46,14 @@
    "win_s": 300,
    "start": 1797067200,
    "end": 1797067500,
-   "p_up": 0.495,
-   "p_down": 0.505,
-   "liq": 4466,
+   "p_up": 0.46,
+   "p_down": 0.54,
+   "liq": 4478,
    "accepting": true,
    "fair_up": 0.51,
-   "edge_up": 0.015,
-   "edge_down": -0.015,
-   "tau_s": 287
+   "edge_up": 0.05,
+   "edge_down": -0.05,
+   "tau_s": 128
   },
   {
    "series": "btc-updown-15m",
@@ -68,10 +68,10 @@
    "p_down": 0.935,
    "liq": 15497,
    "accepting": true,
-   "fair_up": 0.0481,
-   "edge_up": -0.0169,
-   "edge_down": 0.0169,
-   "tau_s": 594
+   "fair_up": 0.0923,
+   "edge_up": 0.0273,
+   "edge_down": -0.0273,
+   "tau_s": 432
   },
   {
    "series": "eth-updown-15m",
@@ -86,10 +86,10 @@
    "p_down": 0.945,
    "liq": 4800,
    "accepting": true,
-   "fair_up": 0.0523,
-   "edge_up": -0.0027,
-   "edge_down": 0.0027,
-   "tau_s": 590
+   "fair_up": 0.0655,
+   "edge_up": 0.0105,
+   "edge_down": -0.0105,
+   "tau_s": 429
   },
   {
    "series": "btc-updown-1h",
@@ -100,14 +100,14 @@
    "win_s": 3600,
    "start": 1797066000,
    "end": 1797069600,
-   "p_up": 0.85,
-   "p_down": 0.15,
-   "liq": 7376,
+   "p_up": 0.525,
+   "p_down": 0.475,
+   "liq": 7351,
    "accepting": true,
-   "fair_up": 0.4775,
-   "edge_up": -0.3725,
-   "edge_down": 0.3725,
-   "tau_s": 2393
+   "fair_up": 0.5854,
+   "edge_up": 0.0604,
+   "edge_down": -0.0604,
+   "tau_s": 2231
   }
  ],
  "cal": {
@@ -116,6 +116,32 @@
   "acc": 64.6
  },
  "settled": [
+  {
+   "question": "Solana Up or Down - December 12, 4:15AM-4:20AM ET",
+   "slug": "sol-updown-5m-1797066900",
+   "outcome": "Down",
+   "entry": 0.865,
+   "exit": 0.9995,
+   "ret_pct": 15.44,
+   "strategy": "sht5",
+   "opened": "2026-12-12T09:17:22Z",
+   "closed": "2026-12-12T09:22:43Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 12, 4:15AM-4:20AM ET",
+   "slug": "btc-updown-5m-1797066900",
+   "outcome": "Up",
+   "entry": 0.21,
+   "exit": 0.0005,
+   "ret_pct": -99.76,
+   "strategy": "sht5",
+   "opened": "2026-12-12T09:17:22Z",
+   "closed": "2026-12-12T09:22:42Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
   {
    "question": "Bitcoin Up or Down - December 12, 4:10AM-4:15AM ET",
    "slug": "btc-updown-5m-1797066600",
@@ -243,32 +269,6 @@
    "strategy": "sht5",
    "opened": "2026-12-12T08:47:25Z",
    "closed": "2026-12-12T08:55:21Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
-  {
-   "question": "Ethereum Up or Down - December 12, 3:45AM-3:50AM ET",
-   "slug": "eth-updown-5m-1797065100",
-   "outcome": "Up",
-   "entry": 0.53,
-   "exit": 0.9995,
-   "ret_pct": 88.39,
-   "strategy": "sht5",
-   "opened": "2026-12-12T08:47:25Z",
-   "closed": "2026-12-12T08:52:44Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 12, 3:45AM-3:50AM ET",
-   "slug": "btc-updown-5m-1797065100",
-   "outcome": "Up",
-   "entry": 0.51,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht5",
-   "opened": "2026-12-12T08:47:25Z",
-   "closed": "2026-12-12T08:52:44Z",
    "invalid": false,
    "reason": "official market resolution, loss"
   }
