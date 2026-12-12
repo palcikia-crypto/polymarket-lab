@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:30:43Z",
+ "updated": "2026-12-12T23:33:33Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -10,14 +10,14 @@
    "win_s": 300,
    "start": 1797118200,
    "end": 1797118500,
-   "p_up": 0.505,
-   "p_down": 0.495,
-   "liq": 21103,
+   "p_up": 0.585,
+   "p_down": 0.415,
+   "liq": 15689,
    "accepting": true,
-   "fair_up": 0.3122,
-   "edge_up": -0.1928,
-   "edge_down": 0.1928,
-   "tau_s": 265
+   "fair_up": 0.5718,
+   "edge_up": -0.0132,
+   "edge_down": 0.0132,
+   "tau_s": 98
   },
   {
    "series": "eth-updown-5m",
@@ -28,14 +28,14 @@
    "win_s": 300,
    "start": 1797118200,
    "end": 1797118500,
-   "p_up": 0.54,
-   "p_down": 0.46,
-   "liq": 9603,
+   "p_up": 0.53,
+   "p_down": 0.47,
+   "liq": 6977,
    "accepting": true,
-   "fair_up": 0.357,
-   "edge_up": -0.183,
-   "edge_down": 0.183,
-   "tau_s": 262
+   "fair_up": 0.5794,
+   "edge_up": 0.0494,
+   "edge_down": -0.0494,
+   "tau_s": 93
   },
   {
    "series": "sol-updown-5m",
@@ -46,14 +46,14 @@
    "win_s": 300,
    "start": 1797118200,
    "end": 1797118500,
-   "p_up": 0.525,
-   "p_down": 0.475,
-   "liq": 4516,
+   "p_up": 0.44,
+   "p_down": 0.56,
+   "liq": 3753,
    "accepting": true,
-   "fair_up": 0.4484,
-   "edge_up": -0.0766,
-   "edge_down": 0.0766,
-   "tau_s": 260
+   "fair_up": 0.4131,
+   "edge_up": -0.0269,
+   "edge_down": 0.0269,
+   "tau_s": 90
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1797118200,
    "end": 1797119100,
-   "p_up": 0.525,
-   "p_down": 0.475,
-   "liq": 13492,
+   "p_up": 0.535,
+   "p_down": 0.465,
+   "liq": 7200,
    "accepting": true,
-   "fair_up": 0.3931,
-   "edge_up": -0.1319,
-   "edge_down": 0.1319,
-   "tau_s": 864
+   "fair_up": 0.5271,
+   "edge_up": -0.0079,
+   "edge_down": 0.0079,
+   "tau_s": 696
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1797118200,
    "end": 1797119100,
-   "p_up": 0.54,
-   "p_down": 0.46,
-   "liq": 7888,
+   "p_up": 0.51,
+   "p_down": 0.49,
+   "liq": 6248,
    "accepting": true,
-   "fair_up": 0.4199,
-   "edge_up": -0.1201,
-   "edge_down": 0.1201,
-   "tau_s": 861
+   "fair_up": 0.5294,
+   "edge_up": 0.0194,
+   "edge_down": -0.0194,
+   "tau_s": 691
   },
   {
    "series": "btc-updown-1h",
@@ -100,22 +100,74 @@
    "win_s": 3600,
    "start": 1797116400,
    "end": 1797120000,
-   "p_up": 0.014,
-   "p_down": 0.986,
-   "liq": 8472,
+   "p_up": 0.007,
+   "p_down": 0.993,
+   "liq": 8259,
    "accepting": true,
    "fair_up": 0.02,
-   "edge_up": 0.006,
-   "edge_down": -0.006,
-   "tau_s": 1763
+   "edge_up": 0.013,
+   "edge_down": -0.013,
+   "tau_s": 1594
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1898,
-  "acc": 64.2
+  "brier": 0.1891,
+  "acc": 64.4
  },
  "settled": [
+  {
+   "question": "Ethereum Up or Down - December 12, 6:25PM-6:30PM ET",
+   "slug": "eth-updown-5m-1797117900",
+   "outcome": "Up",
+   "entry": 0.475,
+   "exit": 0.995,
+   "ret_pct": 109.26,
+   "strategy": "sht5",
+   "opened": "2026-12-12T23:28:01Z",
+   "closed": "2026-12-12T23:33:17Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 12, 6:25PM-6:30PM ET",
+   "slug": "btc-updown-5m-1797117900",
+   "outcome": "Up",
+   "entry": 0.545,
+   "exit": 1.0,
+   "ret_pct": 83.3,
+   "strategy": "sht5",
+   "opened": "2026-12-12T23:28:01Z",
+   "closed": "2026-12-12T23:33:17Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Ethereum Up or Down - December 12, 6:15PM-6:30PM ET",
+   "slug": "eth-updown-15m-1797117300",
+   "outcome": "Up",
+   "entry": 0.53,
+   "exit": 1.0,
+   "ret_pct": 88.5,
+   "strategy": "sht15",
+   "opened": "2026-12-12T23:19:47Z",
+   "closed": "2026-12-12T23:33:16Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 12, 6:15PM-6:30PM ET",
+   "slug": "btc-updown-15m-1797117300",
+   "outcome": "Up",
+   "entry": 0.54,
+   "exit": 1.0,
+   "ret_pct": 85.0,
+   "strategy": "sht15",
+   "opened": "2026-12-12T23:19:47Z",
+   "closed": "2026-12-12T23:33:15Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Bitcoin Up or Down - December 12, 6:20PM-6:25PM ET",
    "slug": "btc-updown-5m-1797117600",
@@ -219,58 +271,6 @@
    "closed": "2026-12-12T23:03:13Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 12, 5:45PM-6:00PM ET",
-   "slug": "eth-updown-15m-1797115500",
-   "outcome": "Down",
-   "entry": 0.57,
-   "exit": 0.995,
-   "ret_pct": 74.38,
-   "strategy": "sht15",
-   "opened": "2026-12-12T22:49:31Z",
-   "closed": "2026-12-12T23:03:13Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 12, 5:45PM-6:00PM ET",
-   "slug": "btc-updown-15m-1797115500",
-   "outcome": "Down",
-   "entry": 0.51,
-   "exit": 1.0,
-   "ret_pct": 95.88,
-   "strategy": "sht15",
-   "opened": "2026-12-12T22:49:31Z",
-   "closed": "2026-12-12T23:03:12Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 12, 5:00PM-6:00PM ET",
-   "slug": "btc-updown-1h-1797112800",
-   "outcome": "Up",
-   "entry": 0.485,
-   "exit": 0.995,
-   "ret_pct": 104.95,
-   "strategy": "sht1h",
-   "opened": "2026-12-12T22:19:10Z",
-   "closed": "2026-12-12T23:03:11Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Ethereum Up or Down - December 12, 5:50PM-5:55PM ET",
-   "slug": "eth-updown-5m-1797115800",
-   "outcome": "Down",
-   "entry": 0.5,
-   "exit": 1.0,
-   "ret_pct": 99.8,
-   "strategy": "sht5",
-   "opened": "2026-12-12T22:52:16Z",
-   "closed": "2026-12-12T22:57:46Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
   }
  ]
 }
