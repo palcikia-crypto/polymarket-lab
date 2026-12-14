@@ -1,22 +1,6 @@
 {
- "cash": 944179.1113679652,
+ "cash": 945857.2254834502,
  "positions": {
-  "btc-updown-5m-1797290100": {
-   "kind": "sht",
-   "slug": "btc-updown-5m-1797290100",
-   "question": "Bitcoin Up or Down - December 14, 6:15PM-6:20PM ET",
-   "series": "btc-updown-5m",
-   "outcome": "Up",
-   "strategy": "sht5",
-   "entry": 0.39,
-   "last": 0.39,
-   "shares": 1278.77,
-   "usd": 498.72,
-   "opened": "2026-12-14T23:18:26Z",
-   "epoch": 1797290306.9403474,
-   "end_ts": 1797290400,
-   "fair_up": 0.98
-  },
   "btc-updown-15m-1797290100": {
    "kind": "sht",
    "slug": "btc-updown-15m-1797290100",
@@ -49,50 +33,24 @@
    "end_ts": 1797292800,
    "fair_up": 0.6912
   },
-  "eth-updown-5m-1797290100": {
+  "eth-updown-15m-1797290100": {
    "kind": "sht",
-   "slug": "eth-updown-5m-1797290100",
-   "question": "Ethereum Up or Down - December 14, 6:15PM-6:20PM ET",
-   "series": "eth-updown-5m",
+   "slug": "eth-updown-15m-1797290100",
+   "question": "Ethereum Up or Down - December 14, 6:15PM-6:30PM ET",
+   "series": "eth-updown-15m",
    "outcome": "Up",
-   "strategy": "sht5",
-   "entry": 0.395,
-   "last": 0.395,
-   "shares": 493.27,
-   "usd": 194.84,
-   "opened": "2026-12-14T23:18:26Z",
-   "epoch": 1797290306.9403727,
-   "end_ts": 1797290400,
-   "fair_up": 0.98
+   "strategy": "sht15",
+   "entry": 0.91,
+   "last": 0.91,
+   "shares": 93.98,
+   "usd": 85.52,
+   "opened": "2026-12-14T23:24:09Z",
+   "epoch": 1797290649.4786525,
+   "end_ts": 1797291000,
+   "fair_up": 0.9769
   }
  },
  "closed": [
-  {
-   "question": "Bitcoin Up or Down - December 14, 3:45AM-4:00AM ET",
-   "slug": "btc-updown-15m-1797237900",
-   "outcome": "Up",
-   "entry": 0.49,
-   "exit": 1.0,
-   "ret_pct": 103.88,
-   "strategy": "sht15",
-   "opened": "2026-12-14T08:50:18Z",
-   "closed": "2026-12-14T09:04:10Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 14, 4:00AM-4:05AM ET",
-   "slug": "btc-updown-5m-1797238800",
-   "outcome": "Down",
-   "entry": 0.56,
-   "exit": 0.9995,
-   "ret_pct": 78.3,
-   "strategy": "sht5",
-   "opened": "2026-12-14T09:01:25Z",
-   "closed": "2026-12-14T09:07:08Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
   {
    "question": "Bitcoin Up or Down - December 14, 4:05AM-4:10AM ET",
    "slug": "btc-updown-5m-1797239100",
@@ -3966,13 +3924,35 @@
    "closed": "2026-12-14T23:18:17Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 14, 6:15PM-6:20PM ET",
+   "slug": "btc-updown-5m-1797290100",
+   "outcome": "Up",
+   "entry": 0.39,
+   "exit": 0.995,
+   "ret_pct": 154.87,
+   "strategy": "sht5",
+   "opened": "2026-12-14T23:18:26Z",
+   "closed": "2026-12-14T23:23:58Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 14, 6:15PM-6:20PM ET",
+   "slug": "eth-updown-5m-1797290100",
+   "outcome": "Up",
+   "entry": 0.395,
+   "exit": 0.9995,
+   "ret_pct": 152.79,
+   "strategy": "sht5",
+   "opened": "2026-12-14T23:18:26Z",
+   "closed": "2026-12-14T23:23:59Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
   }
  ],
  "curve": [
-  [
-   "2026-12-12T01:49:37Z",
-   772490.25
-  ],
   [
    "2026-12-12T01:52:17Z",
    772490.25
@@ -9968,9 +9948,13 @@
   [
    "2026-12-14T23:21:24Z",
    945327.8
+  ],
+  [
+   "2026-12-14T23:24:13Z",
+   946397.87
   ]
  ],
- "runs": 7144,
+ "runs": 7145,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -12483,16 +12467,16 @@
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 945327.8,
-  "cash": 944179.11,
-  "open": 4,
+  "equity": 946397.87,
+  "cash": 945857.23,
+  "open": 3,
   "trades": 300,
   "wins": 193,
   "winrate": 64.3,
-  "pnl_pct": 94432.78,
-  "updated": "2026-12-14T23:21:24Z",
-  "runs": 7144,
-  "sht_open": 4,
+  "pnl_pct": 94539.79,
+  "updated": "2026-12-14T23:24:13Z",
+  "runs": 7145,
+  "sht_open": 3,
   "sht_trades": 2617,
   "sht_pnl": 272087.63
  }
