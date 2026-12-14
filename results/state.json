@@ -1,38 +1,6 @@
 {
- "cash": 935422.066419756,
+ "cash": 935755.9947803661,
  "positions": {
-  "btc-updown-15m-1797274800": {
-   "kind": "sht",
-   "slug": "btc-updown-15m-1797274800",
-   "question": "Bitcoin Up or Down - December 14, 2:00PM-2:15PM ET",
-   "series": "btc-updown-15m",
-   "outcome": "Down",
-   "strategy": "sht15",
-   "entry": 0.49,
-   "last": 0.49,
-   "shares": 541.22,
-   "usd": 265.2,
-   "opened": "2026-12-14T19:05:13Z",
-   "epoch": 1797275113.6205053,
-   "end_ts": 1797275700,
-   "fair_up": 0.4342
-  },
-  "eth-updown-15m-1797274800": {
-   "kind": "sht",
-   "slug": "eth-updown-15m-1797274800",
-   "question": "Ethereum Up or Down - December 14, 2:00PM-2:15PM ET",
-   "series": "eth-updown-15m",
-   "outcome": "Down",
-   "strategy": "sht15",
-   "entry": 0.24,
-   "last": 0.24,
-   "shares": 260.08,
-   "usd": 62.42,
-   "opened": "2026-12-14T19:05:13Z",
-   "epoch": 1797275113.620518,
-   "end_ts": 1797275700,
-   "fair_up": 0.4592
-  },
   "btc-updown-1h-1797274800": {
    "kind": "sht",
    "slug": "btc-updown-1h-1797274800",
@@ -64,35 +32,41 @@
    "epoch": 1797275793.5411406,
    "end_ts": 1797276000,
    "fair_up": 0.6879
+  },
+  "btc-updown-15m-1797275700": {
+   "kind": "sht",
+   "slug": "btc-updown-15m-1797275700",
+   "question": "Bitcoin Up or Down - December 14, 2:15PM-2:30PM ET",
+   "series": "btc-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.6,
+   "last": 0.6,
+   "shares": 508.13,
+   "usd": 304.88,
+   "opened": "2026-12-14T19:19:28Z",
+   "epoch": 1797275968.708212,
+   "end_ts": 1797276600,
+   "fair_up": 0.6884
+  },
+  "eth-updown-15m-1797275700": {
+   "kind": "sht",
+   "slug": "eth-updown-15m-1797275700",
+   "question": "Ethereum Up or Down - December 14, 2:15PM-2:30PM ET",
+   "series": "eth-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.59,
+   "last": 0.59,
+   "shares": 273.59,
+   "usd": 161.42,
+   "opened": "2026-12-14T19:19:28Z",
+   "epoch": 1797275968.7082236,
+   "end_ts": 1797276600,
+   "fair_up": 0.666
   }
  },
  "closed": [
-  {
-   "question": "Solana Up or Down - December 13, 11:50PM-11:55PM ET",
-   "slug": "sol-updown-5m-1797223800",
-   "outcome": "Up",
-   "entry": 0.75,
-   "exit": 1.0,
-   "ret_pct": 33.2,
-   "strategy": "sht5",
-   "opened": "2026-12-14T04:53:03Z",
-   "closed": "2026-12-14T04:58:32Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 13, 11:00PM-12:00AM ET",
-   "slug": "btc-updown-1h-1797220800",
-   "outcome": "Up",
-   "entry": 0.25,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht1h",
-   "opened": "2026-12-14T04:22:00Z",
-   "closed": "2026-12-14T05:04:16Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
   {
    "question": "Bitcoin Up or Down - December 14, 12:00AM-12:05AM ET",
    "slug": "btc-updown-5m-1797224400",
@@ -3966,13 +3940,35 @@
    "closed": "2026-12-14T19:13:29Z",
    "invalid": false,
    "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 14, 2:00PM-2:15PM ET",
+   "slug": "btc-updown-15m-1797274800",
+   "outcome": "Down",
+   "entry": 0.49,
+   "exit": 0.9995,
+   "ret_pct": 103.77,
+   "strategy": "sht15",
+   "opened": "2026-12-14T19:05:13Z",
+   "closed": "2026-12-14T19:19:15Z",
+   "invalid": true,
+   "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 14, 2:00PM-2:15PM ET",
+   "slug": "eth-updown-15m-1797274800",
+   "outcome": "Down",
+   "entry": 0.24,
+   "exit": 1.0,
+   "ret_pct": 316.24,
+   "strategy": "sht15",
+   "opened": "2026-12-14T19:05:13Z",
+   "closed": "2026-12-14T19:19:15Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-11T21:55:01Z",
-   764540.76
-  ],
   [
    "2026-12-11T21:57:48Z",
    764994.55
@@ -9968,9 +9964,13 @@
   [
    "2026-12-14T19:16:36Z",
    936074.13
+  ],
+  [
+   "2026-12-14T19:19:31Z",
+   936546.73
   ]
  ],
- "runs": 7058,
+ "runs": 7059,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9980,11 +9980,6 @@
   "will-satoshi-move-any-bitcoin-in-2026": "2026-12-05T11:07:48Z"
  },
  "cal": [
-  {
-   "p": 0.6248,
-   "win": 1,
-   "tag": "sht15"
-  },
   {
    "p": 0.9717,
    "win": 1,
@@ -12479,21 +12474,26 @@
    "p": 0.91,
    "win": 1,
    "tag": "sht5"
+  },
+  {
+   "p": 0.5408,
+   "win": 1,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 936074.13,
-  "cash": 935422.07,
+  "equity": 936546.73,
+  "cash": 935755.99,
   "open": 4,
   "trades": 300,
-  "wins": 207,
-  "winrate": 69.0,
-  "pnl_pct": 93507.41,
-  "updated": "2026-12-14T19:16:36Z",
-  "runs": 7058,
+  "wins": 208,
+  "winrate": 69.3,
+  "pnl_pct": 93554.67,
+  "updated": "2026-12-14T19:19:31Z",
+  "runs": 7059,
   "sht_open": 4,
-  "sht_trades": 2594,
-  "sht_pnl": 271166.24
+  "sht_trades": 2595,
+  "sht_pnl": 271363.64
  }
 }
