@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:21:14Z",
+ "updated": "2026-12-15T04:24:06Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.495,
    "liq": 26472,
    "accepting": true,
-   "fair_up": 0.6399,
-   "edge_up": 0.1349,
-   "edge_down": -0.1349,
-   "tau_s": 234
+   "fair_up": 0.7959,
+   "edge_up": 0.2909,
+   "edge_down": -0.2909,
+   "tau_s": 64
   },
   {
    "series": "eth-updown-5m",
@@ -32,10 +32,10 @@
    "p_down": 0.495,
    "liq": 7336,
    "accepting": true,
-   "fair_up": 0.6081,
-   "edge_up": 0.1031,
-   "edge_down": -0.1031,
-   "tau_s": 231
+   "fair_up": 0.7249,
+   "edge_up": 0.2199,
+   "edge_down": -0.2199,
+   "tau_s": 61
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.525,
    "liq": 3813,
    "accepting": true,
-   "fair_up": 0.5663,
-   "edge_up": 0.0913,
-   "edge_down": -0.0913,
-   "tau_s": 229
+   "fair_up": 0.7964,
+   "edge_up": 0.3214,
+   "edge_down": -0.3214,
+   "tau_s": 58
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1797308100,
    "end": 1797309000,
-   "p_up": 0.865,
-   "p_down": 0.135,
-   "liq": 31171,
+   "p_up": 0.855,
+   "p_down": 0.145,
+   "liq": 43464,
    "accepting": true,
-   "fair_up": 0.8123,
-   "edge_up": -0.0527,
-   "edge_down": 0.0527,
-   "tau_s": 533
+   "fair_up": 0.872,
+   "edge_up": 0.017,
+   "edge_down": -0.017,
+   "tau_s": 363
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1797308100,
    "end": 1797309000,
-   "p_up": 0.865,
-   "p_down": 0.135,
-   "liq": 3870,
+   "p_up": 0.875,
+   "p_down": 0.125,
+   "liq": 5379,
    "accepting": true,
-   "fair_up": 0.7378,
-   "edge_up": -0.1272,
-   "edge_down": 0.1272,
-   "tau_s": 530
+   "fair_up": 0.7882,
+   "edge_up": -0.0868,
+   "edge_down": 0.0868,
+   "tau_s": 359
   },
   {
    "series": "btc-updown-1h",
@@ -100,22 +100,48 @@
    "win_s": 3600,
    "start": 1797307200,
    "end": 1797310800,
-   "p_up": 0.145,
-   "p_down": 0.855,
-   "liq": 7636,
+   "p_up": 0.165,
+   "p_down": 0.835,
+   "liq": 7637,
    "accepting": true,
-   "fair_up": 0.1429,
-   "edge_up": -0.0021,
-   "edge_down": 0.0021,
-   "tau_s": 2332
+   "fair_up": 0.1396,
+   "edge_up": -0.0254,
+   "edge_down": 0.0254,
+   "tau_s": 2162
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.17,
-  "acc": 67.2
+  "brier": 0.169,
+  "acc": 67.6
  },
  "settled": [
+  {
+   "question": "Ethereum Up or Down - December 14, 11:15PM-11:20PM ET",
+   "slug": "eth-updown-5m-1797308100",
+   "outcome": "Up",
+   "entry": 0.61,
+   "exit": 1.0,
+   "ret_pct": 63.77,
+   "strategy": "sht5",
+   "opened": "2026-12-15T04:18:21Z",
+   "closed": "2026-12-15T04:23:50Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 14, 11:15PM-11:20PM ET",
+   "slug": "btc-updown-5m-1797308100",
+   "outcome": "Up",
+   "entry": 0.52,
+   "exit": 1.0,
+   "ret_pct": 92.11,
+   "strategy": "sht5",
+   "opened": "2026-12-15T04:18:21Z",
+   "closed": "2026-12-15T04:23:50Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Bitcoin Up or Down - December 14, 11:10PM-11:15PM ET",
    "slug": "btc-updown-5m-1797307800",
@@ -243,32 +269,6 @@
    "strategy": "sht5",
    "opened": "2026-12-15T03:52:46Z",
    "closed": "2026-12-15T03:58:10Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 14, 10:50PM-10:55PM ET",
-   "slug": "btc-updown-5m-1797306600",
-   "outcome": "Down",
-   "entry": 0.35,
-   "exit": 0.005,
-   "ret_pct": -98.57,
-   "strategy": "sht5",
-   "opened": "2026-12-15T03:52:46Z",
-   "closed": "2026-12-15T03:58:09Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 14, 10:45PM-10:50PM ET",
-   "slug": "btc-updown-5m-1797306300",
-   "outcome": "Down",
-   "entry": 0.55,
-   "exit": 0.995,
-   "ret_pct": 80.73,
-   "strategy": "sht5",
-   "opened": "2026-12-15T03:47:13Z",
-   "closed": "2026-12-15T03:52:39Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
   }
