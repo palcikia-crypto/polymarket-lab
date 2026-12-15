@@ -1,5 +1,5 @@
 {
- "cash": 945145.8471278502,
+ "cash": 946843.0482478502,
  "positions": {
   "btc-updown-15m-1797292800": {
    "kind": "sht",
@@ -33,37 +33,40 @@
    "end_ts": 1797293700,
    "fair_up": 0.616
   },
-  "btc-updown-5m-1797293100": {
+  "btc-updown-1h-1797292800": {
    "kind": "sht",
-   "slug": "btc-updown-5m-1797293100",
-   "question": "Bitcoin Up or Down - December 14, 7:05PM-7:10PM ET",
-   "series": "btc-updown-5m",
-   "outcome": "Up",
+   "slug": "btc-updown-1h-1797292800",
+   "question": "Bitcoin Up or Down - December 14, 7:00PM-8:00PM ET",
+   "series": "btc-updown-1h",
+   "outcome": "Down",
+   "strategy": "sht1h",
+   "entry": 0.39,
+   "last": 0.39,
+   "shares": 344.0,
+   "usd": 134.16,
+   "opened": "2026-12-15T00:12:37Z",
+   "epoch": 1797293557.4346268,
+   "end_ts": 1797296400,
+   "fair_up": 0.5648
+  },
+  "eth-updown-5m-1797293400": {
+   "kind": "sht",
+   "slug": "eth-updown-5m-1797293400",
+   "question": "Ethereum Up or Down - December 14, 7:10PM-7:15PM ET",
+   "series": "eth-updown-5m",
+   "outcome": "Down",
    "strategy": "sht5",
-   "entry": 0.32,
-   "last": 0.32,
-   "shares": 1978.88,
-   "usd": 633.24,
-   "opened": "2026-12-15T00:07:03Z",
-   "epoch": 1797293223.4335682,
-   "end_ts": 1797293400,
-   "fair_up": 0.9055
+   "entry": 0.51,
+   "last": 0.51,
+   "shares": 285.37,
+   "usd": 145.54,
+   "opened": "2026-12-15T00:12:37Z",
+   "epoch": 1797293557.4346352,
+   "end_ts": 1797293700,
+   "fair_up": 0.3535
   }
  },
  "closed": [
-  {
-   "question": "Bitcoin Up or Down - December 14, 4:50AM-4:55AM ET",
-   "slug": "btc-updown-5m-1797241800",
-   "outcome": "Down",
-   "entry": 0.42,
-   "exit": 1.0,
-   "ret_pct": 137.86,
-   "strategy": "sht5",
-   "opened": "2026-12-14T09:52:48Z",
-   "closed": "2026-12-14T09:58:14Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
   {
    "question": "Bitcoin Up or Down - December 14, 4:00AM-5:00AM ET",
    "slug": "btc-updown-1h-1797238800",
@@ -3950,13 +3953,22 @@
    "closed": "2026-12-15T00:09:40Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 14, 7:05PM-7:10PM ET",
+   "slug": "btc-updown-5m-1797293100",
+   "outcome": "Up",
+   "entry": 0.32,
+   "exit": 1.0,
+   "ret_pct": 212.19,
+   "strategy": "sht5",
+   "opened": "2026-12-15T00:07:03Z",
+   "closed": "2026-12-15T00:12:31Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-12T02:35:52Z",
-   780257.66
-  ],
   [
    "2026-12-12T02:38:35Z",
    780711.31
@@ -9952,9 +9964,13 @@
   [
    "2026-12-15T00:09:56Z",
    946358.03
+  ],
+  [
+   "2026-12-15T00:12:42Z",
+   947701.69
   ]
  ],
- "runs": 7161,
+ "runs": 7162,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9964,11 +9980,6 @@
   "will-satoshi-move-any-bitcoin-in-2026": "2026-12-05T11:07:48Z"
  },
  "cal": [
-  {
-   "p": 0.4236,
-   "win": 0,
-   "tag": "sht15"
-  },
   {
    "p": 0.8457,
    "win": 1,
@@ -12463,21 +12474,26 @@
    "p": 0.9449,
    "win": 1,
    "tag": "sht5"
+  },
+  {
+   "p": 0.9055,
+   "win": 1,
+   "tag": "sht5"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 946358.03,
-  "cash": 945145.85,
-  "open": 3,
+  "equity": 947701.69,
+  "cash": 946843.05,
+  "open": 4,
   "trades": 300,
   "wins": 187,
   "winrate": 62.3,
-  "pnl_pct": 94535.8,
-  "updated": "2026-12-15T00:09:56Z",
-  "runs": 7161,
-  "sht_open": 3,
-  "sht_trades": 2621,
-  "sht_pnl": 271685.94
+  "pnl_pct": 94670.17,
+  "updated": "2026-12-15T00:12:42Z",
+  "runs": 7162,
+  "sht_open": 4,
+  "sht_trades": 2622,
+  "sht_pnl": 273029.6
  }
 }
