@@ -1,5 +1,5 @@
 {
- "cash": 1029595.3123584812,
+ "cash": 1030562.6209884812,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -28,22 +28,6 @@
    "epoch": 1797409042.0216522,
    "end_ts": 1797411600,
    "fair_up": 0.3246
-  },
-  "btc-updown-5m-1797409800": {
-   "kind": "sht",
-   "slug": "btc-updown-5m-1797409800",
-   "question": "Bitcoin Up or Down - December 16, 3:30AM-3:35AM ET",
-   "series": "btc-updown-5m",
-   "outcome": "Down",
-   "strategy": "sht5",
-   "entry": 0.51,
-   "last": 0.51,
-   "shares": 1061.37,
-   "usd": 541.3,
-   "opened": "2026-12-16T08:32:17Z",
-   "epoch": 1797409937.4571455,
-   "end_ts": 1797410100,
-   "fair_up": 0.3809
   },
   "btc-updown-5m-1797410100": {
    "kind": "sht",
@@ -76,22 +60,25 @@
    "epoch": 1797410281.662415,
    "end_ts": 1797410700,
    "fair_up": 0.1729
+  },
+  "eth-updown-15m-1797409800": {
+   "kind": "sht",
+   "slug": "eth-updown-15m-1797409800",
+   "question": "Ethereum Up or Down - December 16, 3:30AM-3:45AM ET",
+   "series": "eth-updown-15m",
+   "outcome": "Down",
+   "strategy": "sht15",
+   "entry": 0.58,
+   "last": 0.58,
+   "shares": 160.34,
+   "usd": 93.0,
+   "opened": "2026-12-16T08:40:44Z",
+   "epoch": 1797410444.9328275,
+   "end_ts": 1797410700,
+   "fair_up": 0.0851
   }
  },
  "closed": [
-  {
-   "question": "Bitcoin Up or Down - December 15, 2:00PM-2:15PM ET",
-   "slug": "btc-updown-15m-1797361200",
-   "outcome": "Down",
-   "entry": 0.2,
-   "exit": 0.0005,
-   "ret_pct": -99.75,
-   "strategy": "sht15",
-   "opened": "2026-12-15T19:07:45Z",
-   "closed": "2026-12-15T19:19:06Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
   {
    "question": "Ethereum Up or Down - December 15, 2:00PM-2:15PM ET",
    "slug": "eth-updown-15m-1797361200",
@@ -3978,13 +3965,22 @@
    "closed": "2026-12-16T08:37:53Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 16, 3:30AM-3:35AM ET",
+   "slug": "btc-updown-5m-1797409800",
+   "outcome": "Down",
+   "entry": 0.51,
+   "exit": 1.0,
+   "ret_pct": 95.88,
+   "strategy": "sht5",
+   "opened": "2026-12-16T08:32:17Z",
+   "closed": "2026-12-16T08:40:37Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-13T08:51:08Z",
-   857935.29
-  ],
   [
    "2026-12-13T08:53:59Z",
    858807.66
@@ -9980,9 +9976,13 @@
   [
    "2026-12-16T08:38:04Z",
    1035599.54
+  ],
+  [
+   "2026-12-16T08:40:48Z",
+   1036118.55
   ]
  ],
- "runs": 7822,
+ "runs": 7823,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9993,11 +9993,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.7423,
-   "win": 0,
-   "tag": "sht5"
-  },
   {
    "p": 0.7818,
    "win": 1,
@@ -12492,21 +12487,26 @@
    "p": 0.655,
    "win": 0,
    "tag": "sht5"
+  },
+  {
+   "p": 0.6191,
+   "win": 1,
+   "tag": "sht5"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1035599.54,
-  "cash": 1029595.31,
+  "equity": 1036118.55,
+  "cash": 1030562.62,
   "open": 5,
   "trades": 300,
-  "wins": 200,
-  "winrate": 66.7,
-  "pnl_pct": 103459.95,
-  "updated": "2026-12-16T08:38:04Z",
-  "runs": 7822,
+  "wins": 201,
+  "winrate": 67.0,
+  "pnl_pct": 103511.85,
+  "updated": "2026-12-16T08:40:48Z",
+  "runs": 7823,
   "sht_open": 4,
-  "sht_trades": 2915,
-  "sht_pnl": 315756.0
+  "sht_trades": 2916,
+  "sht_pnl": 316275.01
  }
 }
