@@ -1,5 +1,5 @@
 {
- "cash": 1087235.178564738,
+ "cash": 1088634.491624738,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -28,22 +28,6 @@
    "epoch": 1797441396.3138845,
    "end_ts": 1797444000,
    "fair_up": 0.5445
-  },
-  "btc-updown-15m-1797442200": {
-   "kind": "sht",
-   "slug": "btc-updown-15m-1797442200",
-   "question": "Bitcoin Up or Down - December 16, 12:30PM-12:45PM ET",
-   "series": "btc-updown-15m",
-   "outcome": "Up",
-   "strategy": "sht15",
-   "entry": 0.36,
-   "last": 0.36,
-   "shares": 1846.94,
-   "usd": 664.9,
-   "opened": "2026-12-16T17:34:13Z",
-   "epoch": 1797442453.0422442,
-   "end_ts": 1797443100,
-   "fair_up": 0.4431
   },
   "btc-updown-5m-1797443100": {
    "kind": "sht",
@@ -76,22 +60,25 @@
    "epoch": 1797443303.919636,
    "end_ts": 1797444000,
    "fair_up": 0.5565
+  },
+  "btc-updown-5m-1797443400": {
+   "kind": "sht",
+   "slug": "btc-updown-5m-1797443400",
+   "question": "Bitcoin Up or Down - December 16, 12:50PM-12:55PM ET",
+   "series": "btc-updown-5m",
+   "outcome": "Down",
+   "strategy": "sht5",
+   "entry": 0.6,
+   "last": 0.6,
+   "shares": 742.97,
+   "usd": 445.78,
+   "opened": "2026-12-16T17:51:25Z",
+   "epoch": 1797443485.7091272,
+   "end_ts": 1797443700,
+   "fair_up": 0.2612
   }
  },
  "closed": [
-  {
-   "question": "Ethereum Up or Down - December 15, 11:05PM-11:10PM ET",
-   "slug": "eth-updown-5m-1797393900",
-   "outcome": "Up",
-   "entry": 0.24,
-   "exit": 0.005,
-   "ret_pct": -97.92,
-   "strategy": "sht5",
-   "opened": "2026-12-16T04:07:16Z",
-   "closed": "2026-12-16T04:12:57Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
   {
    "question": "Solana Up or Down - December 15, 11:05PM-11:10PM ET",
    "slug": "sol-updown-5m-1797393900",
@@ -3978,13 +3965,22 @@
    "closed": "2026-12-16T17:48:12Z",
    "invalid": false,
    "reason": "official market resolution, win"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 16, 12:30PM-12:45PM ET",
+   "slug": "btc-updown-15m-1797442200",
+   "outcome": "Up",
+   "entry": 0.36,
+   "exit": 1.0,
+   "ret_pct": 177.5,
+   "strategy": "sht15",
+   "opened": "2026-12-16T17:34:13Z",
+   "closed": "2026-12-16T17:51:16Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-13T17:35:03Z",
-   883480.08
-  ],
   [
    "2026-12-13T17:37:49Z",
    884099.05
@@ -9980,9 +9976,13 @@
   [
    "2026-12-16T17:48:27Z",
    1093518.75
+  ],
+  [
+   "2026-12-16T17:51:28Z",
+   1094698.95
   ]
  ],
- "runs": 8011,
+ "runs": 8012,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9993,11 +9993,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.9705,
-   "win": 1,
-   "tag": "sht5"
-  },
   {
    "p": 0.6601,
    "win": 1,
@@ -12492,21 +12487,26 @@
    "p": 0.6979,
    "win": 1,
    "tag": "sht5"
+  },
+  {
+   "p": 0.4431,
+   "win": 1,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1093518.75,
-  "cash": 1087235.18,
+  "equity": 1094698.95,
+  "cash": 1088634.49,
   "open": 5,
   "trades": 300,
-  "wins": 212,
-  "winrate": 70.7,
-  "pnl_pct": 109251.88,
-  "updated": "2026-12-16T17:48:27Z",
-  "runs": 8011,
+  "wins": 213,
+  "winrate": 71.0,
+  "pnl_pct": 109369.89,
+  "updated": "2026-12-16T17:51:28Z",
+  "runs": 8012,
   "sht_open": 4,
-  "sht_trades": 2991,
-  "sht_pnl": 338820.59
+  "sht_trades": 2992,
+  "sht_pnl": 340000.78
  }
 }
