@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:01:51Z",
+ "updated": "2026-12-17T05:04:36Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -14,10 +14,10 @@
    "p_down": 0.585,
    "liq": 35657,
    "accepting": true,
-   "fair_up": 0.6091,
-   "edge_up": 0.1941,
-   "edge_down": -0.1941,
-   "tau_s": 196
+   "fair_up": 0.6015,
+   "edge_up": 0.1865,
+   "edge_down": -0.1865,
+   "tau_s": 34
   },
   {
    "series": "eth-updown-5m",
@@ -32,28 +32,10 @@
    "p_down": 0.425,
    "liq": 4594,
    "accepting": true,
-   "fair_up": 0.4047,
-   "edge_up": -0.1703,
-   "edge_down": 0.1703,
-   "tau_s": 193
-  },
-  {
-   "series": "sol-updown-5m",
-   "tag": "sht5",
-   "slug": "sol-updown-5m-1797483600",
-   "title": "Solana Up or Down - December 17, 12:00AM-12:05AM ET",
-   "sym": "SOLUSDT",
-   "win_s": 300,
-   "start": 1797483600,
-   "end": 1797483900,
-   "p_up": 0.565,
-   "p_down": 0.435,
-   "liq": 1625,
-   "accepting": true,
-   "fair_up": 0.51,
-   "edge_up": -0.055,
-   "edge_down": 0.055,
-   "tau_s": 192
+   "fair_up": 0.1815,
+   "edge_up": -0.3935,
+   "edge_down": 0.3935,
+   "tau_s": 30
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +46,14 @@
    "win_s": 900,
    "start": 1797483600,
    "end": 1797484500,
-   "p_up": 0.485,
-   "p_down": 0.515,
-   "liq": 16379,
+   "p_up": 0.555,
+   "p_down": 0.445,
+   "liq": 24700,
    "accepting": true,
-   "fair_up": 0.5548,
-   "edge_up": 0.0698,
-   "edge_down": -0.0698,
-   "tau_s": 795
+   "fair_up": 0.5241,
+   "edge_up": -0.0309,
+   "edge_down": 0.0309,
+   "tau_s": 632
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +64,14 @@
    "win_s": 900,
    "start": 1797483600,
    "end": 1797484500,
-   "p_up": 0.49,
-   "p_down": 0.51,
-   "liq": 8418,
+   "p_up": 0.45,
+   "p_down": 0.55,
+   "liq": 5593,
    "accepting": true,
-   "fair_up": 0.4525,
-   "edge_up": -0.0375,
-   "edge_down": 0.0375,
-   "tau_s": 792
+   "fair_up": 0.4201,
+   "edge_up": -0.0299,
+   "edge_down": 0.0299,
+   "tau_s": 629
   },
   {
    "series": "btc-updown-1h",
@@ -104,18 +86,44 @@
    "p_down": 0.505,
    "liq": 15105,
    "accepting": true,
-   "fair_up": 0.5262,
-   "edge_up": 0.0312,
-   "edge_down": -0.0312,
-   "tau_s": 3494
+   "fair_up": 0.5205,
+   "edge_up": 0.0255,
+   "edge_down": -0.0255,
+   "tau_s": 3331
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1699,
-  "acc": 65.4
+  "brier": 0.1698,
+  "acc": 65.6
  },
  "settled": [
+  {
+   "question": "Bitcoin Up or Down - December 16, 11:45PM-12:00AM ET",
+   "slug": "btc-updown-15m-1797482700",
+   "outcome": "Up",
+   "entry": 0.23,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht15",
+   "opened": "2026-12-17T04:50:07Z",
+   "closed": "2026-12-17T05:04:21Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 16, 11:00PM-12:00AM ET",
+   "slug": "btc-updown-1h-1797480000",
+   "outcome": "Down",
+   "entry": 0.49,
+   "exit": 1.0,
+   "ret_pct": 103.87,
+   "strategy": "sht1h",
+   "opened": "2026-12-17T04:12:30Z",
+   "closed": "2026-12-17T05:04:20Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
   {
    "question": "Ethereum Up or Down - December 16, 11:50PM-11:55PM ET",
    "slug": "eth-updown-5m-1797483000",
@@ -243,32 +251,6 @@
    "strategy": "sht15",
    "opened": "2026-12-17T04:18:23Z",
    "closed": "2026-12-17T04:35:34Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
-  {
-   "question": "Ethereum Up or Down - December 16, 11:25PM-11:30PM ET",
-   "slug": "eth-updown-5m-1797481500",
-   "outcome": "Down",
-   "entry": 0.32,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht5",
-   "opened": "2026-12-17T04:27:03Z",
-   "closed": "2026-12-17T04:32:38Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 16, 11:25PM-11:30PM ET",
-   "slug": "btc-updown-5m-1797481500",
-   "outcome": "Down",
-   "entry": 0.25,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht5",
-   "opened": "2026-12-17T04:27:03Z",
-   "closed": "2026-12-17T04:32:38Z",
    "invalid": false,
    "reason": "official market resolution, loss"
   }
