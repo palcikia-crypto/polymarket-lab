@@ -1,5 +1,5 @@
 {
- "cash": 1217756.3060206652,
+ "cash": 1217579.0860206652,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -29,22 +29,6 @@
    "end_ts": 1797617700,
    "fair_up": 0.7996
   },
-  "eth-updown-5m-1797617100": {
-   "kind": "sht",
-   "slug": "eth-updown-5m-1797617100",
-   "question": "Ethereum Up or Down - December 18, 1:05PM-1:10PM ET",
-   "series": "eth-updown-5m",
-   "outcome": "Up",
-   "strategy": "sht5",
-   "entry": 0.52,
-   "last": 0.52,
-   "shares": 147.54,
-   "usd": 76.72,
-   "opened": "2026-12-18T18:07:41Z",
-   "epoch": 1797617261.9322543,
-   "end_ts": 1797617400,
-   "fair_up": 0.6548
-  },
   "eth-updown-15m-1797616800": {
    "kind": "sht",
    "slug": "eth-updown-15m-1797616800",
@@ -60,22 +44,25 @@
    "epoch": 1797617261.9322622,
    "end_ts": 1797617700,
    "fair_up": 0.8146
+  },
+  "btc-updown-1h-1797616800": {
+   "kind": "sht",
+   "slug": "btc-updown-1h-1797616800",
+   "question": "Bitcoin Up or Down - December 18, 1:00PM-2:00PM ET",
+   "series": "btc-updown-1h",
+   "outcome": "Up",
+   "strategy": "sht1h",
+   "entry": 0.54,
+   "last": 0.54,
+   "shares": 328.19,
+   "usd": 177.22,
+   "opened": "2026-12-18T18:13:54Z",
+   "epoch": 1797617634.776897,
+   "end_ts": 1797620400,
+   "fair_up": 0.6256
   }
  },
  "closed": [
-  {
-   "question": "Bitcoin Up or Down - December 17, 10:30PM-10:45PM ET",
-   "slug": "btc-updown-15m-1797564600",
-   "outcome": "Up",
-   "entry": 0.58,
-   "exit": 0.9995,
-   "ret_pct": 72.16,
-   "strategy": "sht15",
-   "opened": "2026-12-18T03:34:01Z",
-   "closed": "2026-12-18T03:49:12Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
   {
    "question": "Bitcoin Up or Down - December 17, 10:40PM-10:45PM ET",
    "slug": "btc-updown-5m-1797565200",
@@ -3962,13 +3949,22 @@
    "closed": "2026-12-18T18:04:38Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 18, 1:05PM-1:10PM ET",
+   "slug": "eth-updown-5m-1797617100",
+   "outcome": "Up",
+   "entry": 0.52,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht5",
+   "opened": "2026-12-18T18:07:41Z",
+   "closed": "2026-12-18T18:13:41Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
   }
  ],
  "curve": [
-  [
-   "2026-12-15T16:26:24Z",
-   986832.13
-  ],
   [
    "2026-12-15T16:29:25Z",
    987126.03
@@ -9964,9 +9960,13 @@
   [
    "2026-12-18T18:10:44Z",
    1223141.37
+  ],
+  [
+   "2026-12-18T18:13:59Z",
+   1223064.65
   ]
  ],
- "runs": 8983,
+ "runs": 8984,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9977,11 +9977,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.6618,
-   "win": 1,
-   "tag": "sht1h"
-  },
   {
    "p": 0.6368,
    "win": 0,
@@ -12476,21 +12471,26 @@
    "p": 0.3578,
    "win": 1,
    "tag": "sht1h"
+  },
+  {
+   "p": 0.6548,
+   "win": 0,
+   "tag": "sht5"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1223141.37,
-  "cash": 1217756.31,
+  "equity": 1223064.65,
+  "cash": 1217579.09,
   "open": 4,
   "trades": 300,
-  "wins": 187,
-  "winrate": 62.3,
-  "pnl_pct": 122214.14,
-  "updated": "2026-12-18T18:10:44Z",
-  "runs": 8983,
+  "wins": 186,
+  "winrate": 62.0,
+  "pnl_pct": 122206.47,
+  "updated": "2026-12-18T18:13:59Z",
+  "runs": 8984,
   "sht_open": 3,
-  "sht_trades": 3449,
-  "sht_pnl": 385788.46
+  "sht_trades": 3450,
+  "sht_pnl": 385711.74
  }
 }
