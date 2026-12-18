@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:15:54Z",
+ "updated": "2026-12-18T12:18:51Z",
  "live": [
   {
    "series": "btc-updown-5m",
@@ -10,14 +10,14 @@
    "win_s": 300,
    "start": 1797596100,
    "end": 1797596400,
-   "p_up": 0.495,
-   "p_down": 0.505,
-   "liq": 27051,
+   "p_up": 0.505,
+   "p_down": 0.495,
+   "liq": 38368,
    "accepting": true,
-   "fair_up": 0.3588,
-   "edge_up": -0.1362,
-   "edge_down": 0.1362,
-   "tau_s": 253
+   "fair_up": 0.3975,
+   "edge_up": -0.1075,
+   "edge_down": 0.1075,
+   "tau_s": 81
   },
   {
    "series": "eth-updown-5m",
@@ -28,14 +28,14 @@
    "win_s": 300,
    "start": 1797596100,
    "end": 1797596400,
-   "p_up": 0.505,
-   "p_down": 0.495,
-   "liq": 10557,
+   "p_up": 0.57,
+   "p_down": 0.43,
+   "liq": 6825,
    "accepting": true,
-   "fair_up": 0.4934,
-   "edge_up": -0.0116,
-   "edge_down": 0.0116,
-   "tau_s": 250
+   "fair_up": 0.7523,
+   "edge_up": 0.1823,
+   "edge_down": -0.1823,
+   "tau_s": 78
   },
   {
    "series": "sol-updown-5m",
@@ -50,10 +50,10 @@
    "p_down": 0.42,
    "liq": 1848,
    "accepting": true,
-   "fair_up": 0.6435,
-   "edge_up": 0.0635,
-   "edge_down": -0.0635,
-   "tau_s": 248
+   "fair_up": 0.8659,
+   "edge_up": 0.2859,
+   "edge_down": -0.2859,
+   "tau_s": 76
   },
   {
    "series": "btc-updown-15m",
@@ -64,14 +64,14 @@
    "win_s": 900,
    "start": 1797596100,
    "end": 1797597000,
-   "p_up": 0.495,
-   "p_down": 0.505,
-   "liq": 15073,
+   "p_up": 0.325,
+   "p_down": 0.675,
+   "liq": 38587,
    "accepting": true,
-   "fair_up": 0.4219,
-   "edge_up": -0.0731,
-   "edge_down": 0.0731,
-   "tau_s": 852
+   "fair_up": 0.4642,
+   "edge_up": 0.1392,
+   "edge_down": -0.1392,
+   "tau_s": 680
   },
   {
    "series": "eth-updown-15m",
@@ -82,14 +82,14 @@
    "win_s": 900,
    "start": 1797596100,
    "end": 1797597000,
-   "p_up": 0.505,
-   "p_down": 0.495,
-   "liq": 4987,
+   "p_up": 0.455,
+   "p_down": 0.545,
+   "liq": 5655,
    "accepting": true,
-   "fair_up": 0.501,
-   "edge_up": -0.004,
-   "edge_down": 0.004,
-   "tau_s": 849
+   "fair_up": 0.5919,
+   "edge_up": 0.1369,
+   "edge_down": -0.1369,
+   "tau_s": 677
   },
   {
    "series": "btc-updown-1h",
@@ -100,22 +100,74 @@
    "win_s": 3600,
    "start": 1797595200,
    "end": 1797598800,
-   "p_up": 0.535,
-   "p_down": 0.465,
-   "liq": 8709,
+   "p_up": 0.555,
+   "p_down": 0.445,
+   "liq": 9084,
    "accepting": true,
-   "fair_up": 0.5286,
-   "edge_up": -0.0064,
-   "edge_down": 0.0064,
-   "tau_s": 2651
+   "fair_up": 0.5465,
+   "edge_up": -0.0085,
+   "edge_down": 0.0085,
+   "tau_s": 2479
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1869,
+  "brier": 0.1871,
   "acc": 60.2
  },
  "settled": [
+  {
+   "question": "Solana Up or Down - December 18, 7:10AM-7:15AM ET",
+   "slug": "sol-updown-5m-1797595800",
+   "outcome": "Up",
+   "entry": 0.51,
+   "exit": 1.0,
+   "ret_pct": 95.88,
+   "strategy": "sht5",
+   "opened": "2026-12-18T12:12:43Z",
+   "closed": "2026-12-18T12:18:34Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
+  },
+  {
+   "question": "Ethereum Up or Down - December 18, 7:10AM-7:15AM ET",
+   "slug": "eth-updown-5m-1797595800",
+   "outcome": "Down",
+   "entry": 0.26,
+   "exit": 0.0005,
+   "ret_pct": -99.81,
+   "strategy": "sht5",
+   "opened": "2026-12-18T12:12:43Z",
+   "closed": "2026-12-18T12:18:33Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 18, 7:00AM-7:15AM ET",
+   "slug": "eth-updown-15m-1797595200",
+   "outcome": "Down",
+   "entry": 0.49,
+   "exit": 0.0005,
+   "ret_pct": -99.9,
+   "strategy": "sht15",
+   "opened": "2026-12-18T12:03:28Z",
+   "closed": "2026-12-18T12:18:33Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 18, 7:00AM-7:15AM ET",
+   "slug": "btc-updown-15m-1797595200",
+   "outcome": "Down",
+   "entry": 0.39,
+   "exit": 0.0005,
+   "ret_pct": -99.87,
+   "strategy": "sht15",
+   "opened": "2026-12-18T12:03:28Z",
+   "closed": "2026-12-18T12:18:32Z",
+   "invalid": true,
+   "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
   {
    "question": "Ethereum Up or Down - December 18, 7:00AM-7:05AM ET",
    "slug": "eth-updown-5m-1797595200",
@@ -217,58 +269,6 @@
    "strategy": "sht5",
    "opened": "2026-12-18T11:48:14Z",
    "closed": "2026-12-18T11:54:19Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 18, 6:45AM-6:50AM ET",
-   "slug": "btc-updown-5m-1797594300",
-   "outcome": "Up",
-   "entry": 0.53,
-   "exit": 1.0,
-   "ret_pct": 88.49,
-   "strategy": "sht5",
-   "opened": "2026-12-18T11:48:14Z",
-   "closed": "2026-12-18T11:54:18Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 18, 6:30AM-6:45AM ET",
-   "slug": "btc-updown-15m-1797593400",
-   "outcome": "Up",
-   "entry": 0.43,
-   "exit": 0.0,
-   "ret_pct": -100.0,
-   "strategy": "sht15",
-   "opened": "2026-12-18T11:33:18Z",
-   "closed": "2026-12-18T11:51:13Z",
-   "invalid": false,
-   "reason": "official market resolution, loss"
-  },
-  {
-   "question": "Ethereum Up or Down - December 18, 6:40AM-6:45AM ET",
-   "slug": "eth-updown-5m-1797594000",
-   "outcome": "Up",
-   "entry": 0.15,
-   "exit": 0.0005,
-   "ret_pct": -99.67,
-   "strategy": "sht5",
-   "opened": "2026-12-18T11:42:06Z",
-   "closed": "2026-12-18T11:48:01Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 18, 6:40AM-6:45AM ET",
-   "slug": "btc-updown-5m-1797594000",
-   "outcome": "Up",
-   "entry": 0.25,
-   "exit": 0.005,
-   "ret_pct": -98.0,
-   "strategy": "sht5",
-   "opened": "2026-12-18T11:42:06Z",
-   "closed": "2026-12-18T11:48:01Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
   }
