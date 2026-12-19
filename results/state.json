@@ -1,5 +1,5 @@
 {
- "cash": 1254916.965185336,
+ "cash": 1254492.225185336,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -12,22 +12,6 @@
    "usd": 4085.78,
    "opened": "2026-12-15T10:28:03Z",
    "epoch": 1797330483.2052872
-  },
-  "eth-updown-15m-1797655500": {
-   "kind": "sht",
-   "slug": "eth-updown-15m-1797655500",
-   "question": "Ethereum Up or Down - December 18, 11:45PM-12:00AM ET",
-   "series": "eth-updown-15m",
-   "outcome": "Down",
-   "strategy": "sht15",
-   "entry": 0.42,
-   "last": 0.42,
-   "shares": 235.57,
-   "usd": 98.94,
-   "opened": "2026-12-19T04:53:57Z",
-   "epoch": 1797656037.4683888,
-   "end_ts": 1797656400,
-   "fair_up": 0.5259
   },
   "btc-updown-5m-1797656400": {
    "kind": "sht",
@@ -76,22 +60,25 @@
    "epoch": 1797656603.386841,
    "end_ts": 1797656700,
    "fair_up": 0.8435
+  },
+  "btc-updown-5m-1797656700": {
+   "kind": "sht",
+   "slug": "btc-updown-5m-1797656700",
+   "question": "Bitcoin Up or Down - December 19, 12:05AM-12:10AM ET",
+   "series": "btc-updown-5m",
+   "outcome": "Up",
+   "strategy": "sht5",
+   "entry": 0.51,
+   "last": 0.51,
+   "shares": 832.82,
+   "usd": 424.74,
+   "opened": "2026-12-19T05:06:24Z",
+   "epoch": 1797656784.8180232,
+   "end_ts": 1797657000,
+   "fair_up": 0.6686
   }
  },
  "closed": [
-  {
-   "question": "Ethereum Up or Down - December 18, 7:45AM-8:00AM ET",
-   "slug": "eth-updown-15m-1797597900",
-   "outcome": "Down",
-   "entry": 0.38,
-   "exit": 1.0,
-   "ret_pct": 162.89,
-   "strategy": "sht15",
-   "opened": "2026-12-18T12:48:33Z",
-   "closed": "2026-12-18T13:03:25Z",
-   "invalid": false,
-   "reason": "official market resolution, win"
-  },
   {
    "question": "Bitcoin Up or Down - December 18, 7:55AM-8:00AM ET",
    "slug": "btc-updown-5m-1797598500",
@@ -3978,13 +3965,22 @@
    "closed": "2026-12-19T05:03:10Z",
    "invalid": true,
    "reason": "official market resolution, loss, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 18, 11:45PM-12:00AM ET",
+   "slug": "eth-updown-15m-1797655500",
+   "outcome": "Down",
+   "entry": 0.42,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht15",
+   "opened": "2026-12-19T04:53:57Z",
+   "closed": "2026-12-19T05:06:18Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
   }
  ],
  "curve": [
-  [
-   "2026-12-16T01:14:51Z",
-   1016393.29
-  ],
   [
    "2026-12-16T01:17:46Z",
    1016188.62
@@ -9980,9 +9976,13 @@
   [
    "2026-12-19T05:03:26Z",
    1260099.05
+  ],
+  [
+   "2026-12-19T05:06:29Z",
+   1260000.11
   ]
  ],
- "runs": 9167,
+ "runs": 9168,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9993,11 +9993,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.3915,
-   "win": 1,
-   "tag": "sht5"
-  },
   {
    "p": 0.4952,
    "win": 0,
@@ -12492,21 +12487,26 @@
    "p": 0.4151,
    "win": 1,
    "tag": "sht1h"
+  },
+  {
+   "p": 0.4741,
+   "win": 0,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1260099.05,
-  "cash": 1254916.97,
+  "equity": 1260000.11,
+  "cash": 1254492.23,
   "open": 5,
   "trades": 300,
-  "wins": 205,
-  "winrate": 68.3,
-  "pnl_pct": 125909.9,
-  "updated": "2026-12-19T05:03:26Z",
-  "runs": 9167,
+  "wins": 204,
+  "winrate": 68.0,
+  "pnl_pct": 125900.01,
+  "updated": "2026-12-19T05:06:29Z",
+  "runs": 9168,
   "sht_open": 4,
-  "sht_trades": 3529,
-  "sht_pnl": 398771.18
+  "sht_trades": 3530,
+  "sht_pnl": 398672.24
  }
 }
