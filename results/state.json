@@ -1,5 +1,5 @@
 {
- "cash": 1243339.4438170306,
+ "cash": 1242763.2238170307,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -28,22 +28,6 @@
    "epoch": 1797646624.5647836,
    "end_ts": 1797649200,
    "fair_up": 0.5487
-  },
-  "eth-updown-15m-1797646500": {
-   "kind": "sht",
-   "slug": "eth-updown-15m-1797646500",
-   "question": "Ethereum Up or Down - December 18, 9:15PM-9:30PM ET",
-   "series": "eth-updown-15m",
-   "outcome": "Up",
-   "strategy": "sht15",
-   "entry": 0.26,
-   "last": 0.26,
-   "shares": 425.85,
-   "usd": 110.72,
-   "opened": "2026-12-19T02:20:09Z",
-   "epoch": 1797646809.3926737,
-   "end_ts": 1797647400,
-   "fair_up": 0.3441
   },
   "btc-updown-5m-1797647400": {
    "kind": "sht",
@@ -76,22 +60,25 @@
    "epoch": 1797647538.6065578,
    "end_ts": 1797647700,
    "fair_up": 0.4115
+  },
+  "btc-updown-15m-1797647400": {
+   "kind": "sht",
+   "slug": "btc-updown-15m-1797647400",
+   "question": "Bitcoin Up or Down - December 18, 9:30PM-9:45PM ET",
+   "series": "btc-updown-15m",
+   "outcome": "Up",
+   "strategy": "sht15",
+   "entry": 0.37,
+   "last": 0.37,
+   "shares": 1557.35,
+   "usd": 576.22,
+   "opened": "2026-12-19T02:35:33Z",
+   "epoch": 1797647733.0179052,
+   "end_ts": 1797648300,
+   "fair_up": 0.4249
   }
  },
  "closed": [
-  {
-   "question": "Ethereum Up or Down - December 18, 5:30AM-5:35AM ET",
-   "slug": "eth-updown-5m-1797589800",
-   "outcome": "Down",
-   "entry": 0.21,
-   "exit": 0.9995,
-   "ret_pct": 375.47,
-   "strategy": "sht5",
-   "opened": "2026-12-18T10:32:47Z",
-   "closed": "2026-12-18T10:38:39Z",
-   "invalid": true,
-   "reason": "official market resolution, win, EXCLUDED from stats"
-  },
   {
    "question": "Solana Up or Down - December 18, 5:30AM-5:35AM ET",
    "slug": "sol-updown-5m-1797589800",
@@ -3978,13 +3965,22 @@
    "closed": "2026-12-19T02:32:10Z",
    "invalid": true,
    "reason": "official market resolution, win, EXCLUDED from stats"
+  },
+  {
+   "question": "Ethereum Up or Down - December 18, 9:15PM-9:30PM ET",
+   "slug": "eth-updown-15m-1797646500",
+   "outcome": "Up",
+   "entry": 0.26,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht15",
+   "opened": "2026-12-19T02:20:09Z",
+   "closed": "2026-12-19T02:35:24Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
   }
  ],
  "curve": [
-  [
-   "2026-12-15T22:54:22Z",
-   1005699.33
-  ],
   [
    "2026-12-15T22:57:05Z",
    1005697.11
@@ -9980,9 +9976,13 @@
   [
    "2026-12-19T02:32:22Z",
    1248631.51
+  ],
+  [
+   "2026-12-19T02:35:35Z",
+   1248520.79
   ]
  ],
- "runs": 9118,
+ "runs": 9119,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9993,11 +9993,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.4971,
-   "win": 0,
-   "tag": "sht15"
-  },
   {
    "p": 0.5755,
    "win": 1,
@@ -12492,21 +12487,26 @@
    "p": 0.6872,
    "win": 1,
    "tag": "sht15"
+  },
+  {
+   "p": 0.3441,
+   "win": 0,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1248631.51,
-  "cash": 1243339.44,
+  "equity": 1248520.79,
+  "cash": 1242763.22,
   "open": 5,
   "trades": 300,
-  "wins": 186,
-  "winrate": 62.0,
-  "pnl_pct": 124763.15,
-  "updated": "2026-12-19T02:32:22Z",
-  "runs": 9118,
+  "wins": 185,
+  "winrate": 61.7,
+  "pnl_pct": 124752.08,
+  "updated": "2026-12-19T02:35:35Z",
+  "runs": 9119,
   "sht_open": 4,
-  "sht_trades": 3514,
-  "sht_pnl": 394544.64
+  "sht_trades": 3515,
+  "sht_pnl": 394433.92
  }
 }
