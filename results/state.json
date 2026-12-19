@@ -1,5 +1,5 @@
 {
- "cash": 1258539.4355701015,
+ "cash": 1259078.6426301014,
  "positions": {
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
@@ -28,22 +28,6 @@
    "epoch": 1797664517.5544496,
    "end_ts": 1797667200,
    "fair_up": 0.5629
-  },
-  "btc-updown-15m-1797664500": {
-   "kind": "sht",
-   "slug": "btc-updown-15m-1797664500",
-   "question": "Bitcoin Up or Down - December 19, 2:15AM-2:30AM ET",
-   "series": "btc-updown-15m",
-   "outcome": "Up",
-   "strategy": "sht15",
-   "entry": 0.49,
-   "last": 0.49,
-   "shares": 672.94,
-   "usd": 329.74,
-   "opened": "2026-12-19T07:18:11Z",
-   "epoch": 1797664691.9963188,
-   "end_ts": 1797665400,
-   "fair_up": 0.546
   },
   "btc-updown-5m-1797665400": {
    "kind": "sht",
@@ -76,22 +60,25 @@
    "epoch": 1797665605.443771,
    "end_ts": 1797666300,
    "fair_up": 0.5296
+  },
+  "eth-updown-5m-1797665700": {
+   "kind": "sht",
+   "slug": "eth-updown-5m-1797665700",
+   "question": "Ethereum Up or Down - December 19, 2:35AM-2:40AM ET",
+   "series": "eth-updown-5m",
+   "outcome": "Down",
+   "strategy": "sht5",
+   "entry": 0.565,
+   "last": 0.565,
+   "shares": 235.5,
+   "usd": 133.06,
+   "opened": "2026-12-19T07:36:33Z",
+   "epoch": 1797665793.2240906,
+   "end_ts": 1797666000,
+   "fair_up": 0.2602
   }
  },
  "closed": [
-  {
-   "question": "Ethereum Up or Down - December 18, 10:00AM-10:15AM ET",
-   "slug": "eth-updown-15m-1797606000",
-   "outcome": "Down",
-   "entry": 0.21,
-   "exit": 0.0005,
-   "ret_pct": -99.76,
-   "strategy": "sht15",
-   "opened": "2026-12-18T15:08:26Z",
-   "closed": "2026-12-18T15:17:51Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
-  },
   {
    "question": "Bitcoin Up or Down - December 18, 10:15AM-10:20AM ET",
    "slug": "btc-updown-5m-1797606900",
@@ -3978,13 +3965,22 @@
    "closed": "2026-12-19T07:33:12Z",
    "invalid": false,
    "reason": "official market resolution, loss"
+  },
+  {
+   "question": "Bitcoin Up or Down - December 19, 2:15AM-2:30AM ET",
+   "slug": "btc-updown-15m-1797664500",
+   "outcome": "Up",
+   "entry": 0.49,
+   "exit": 1.0,
+   "ret_pct": 103.88,
+   "strategy": "sht15",
+   "opened": "2026-12-19T07:18:11Z",
+   "closed": "2026-12-19T07:36:26Z",
+   "invalid": false,
+   "reason": "official market resolution, win"
   }
  ],
  "curve": [
-  [
-   "2026-12-16T03:35:28Z",
-   1023077.68
-  ],
   [
    "2026-12-16T03:38:19Z",
    1023807.79
@@ -9980,9 +9976,13 @@
   [
    "2026-12-19T07:33:28Z",
    1264263.52
+  ],
+  [
+   "2026-12-19T07:36:38Z",
+   1264606.04
   ]
  ],
- "runs": 9216,
+ "runs": 9217,
  "done_keys": {
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-03T05:53:54Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:42:06Z",
@@ -9993,11 +9993,6 @@
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": "2026-12-15T10:28:03Z"
  },
  "cal": [
-  {
-   "p": 0.7252,
-   "win": 0,
-   "tag": "sht15"
-  },
   {
    "p": 0.561,
    "win": 0,
@@ -12492,21 +12487,26 @@
    "p": 0.4925,
    "win": 0,
    "tag": "sht5"
+  },
+  {
+   "p": 0.546,
+   "win": 1,
+   "tag": "sht15"
   }
  ],
  "reset": "2026-11-30 full paper reset after settle-bug audit; previous book archived in results/archive_state_20261130.json",
  "stats": {
-  "equity": 1264263.52,
-  "cash": 1258539.44,
+  "equity": 1264606.04,
+  "cash": 1259078.64,
   "open": 5,
   "trades": 300,
-  "wins": 201,
-  "winrate": 67.0,
-  "pnl_pct": 126326.35,
-  "updated": "2026-12-19T07:33:28Z",
-  "runs": 9216,
+  "wins": 202,
+  "winrate": 67.3,
+  "pnl_pct": 126360.6,
+  "updated": "2026-12-19T07:36:38Z",
+  "runs": 9217,
   "sht_open": 4,
-  "sht_trades": 3554,
-  "sht_pnl": 399447.33
+  "sht_trades": 3555,
+  "sht_pnl": 399789.86
  }
 }
