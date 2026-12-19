@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-19T01:09:38Z",
+ "updated": "2026-12-19T01:12:40Z",
  "live": [
   {
    "series": "btc-updown-5m",
    "tag": "sht5",
-   "slug": "btc-updown-5m-1797642300",
-   "title": "Bitcoin Up or Down - December 18, 8:05PM-8:10PM ET",
+   "slug": "btc-updown-5m-1797642600",
+   "title": "Bitcoin Up or Down - December 18, 8:10PM-8:15PM ET",
    "sym": "BTCUSDT",
    "win_s": 300,
-   "start": 1797642300,
-   "end": 1797642600,
-   "p_up": 0.215,
-   "p_down": 0.785,
-   "liq": 58001,
+   "start": 1797642600,
+   "end": 1797642900,
+   "p_up": 0.405,
+   "p_down": 0.595,
+   "liq": 40763,
    "accepting": true,
-   "fair_up": 0.8401,
-   "edge_up": 0.6251,
-   "edge_down": -0.6251,
-   "tau_s": 33
+   "fair_up": 0.2031,
+   "edge_up": -0.2019,
+   "edge_down": 0.2019,
+   "tau_s": 148
   },
   {
    "series": "btc-updown-15m",
@@ -28,14 +28,32 @@
    "win_s": 900,
    "start": 1797642000,
    "end": 1797642900,
+   "p_up": 0.695,
+   "p_down": 0.305,
+   "liq": 47763,
+   "accepting": true,
+   "fair_up": 0.6255,
+   "edge_up": -0.0695,
+   "edge_down": 0.0695,
+   "tau_s": 147
+  },
+  {
+   "series": "eth-updown-5m",
+   "tag": "sht5",
+   "slug": "eth-updown-5m-1797642600",
+   "title": "Ethereum Up or Down - December 18, 8:10PM-8:15PM ET",
+   "sym": "ETHUSDT",
+   "win_s": 300,
+   "start": 1797642600,
+   "end": 1797642900,
    "p_up": 0.565,
    "p_down": 0.435,
-   "liq": 42311,
+   "liq": 4638,
    "accepting": true,
-   "fair_up": 0.7674,
-   "edge_up": 0.2024,
-   "edge_down": -0.2024,
-   "tau_s": 331
+   "fair_up": 0.3189,
+   "edge_up": -0.2461,
+   "edge_down": 0.2461,
+   "tau_s": 145
   },
   {
    "series": "eth-updown-15m",
@@ -46,14 +64,32 @@
    "win_s": 900,
    "start": 1797642000,
    "end": 1797642900,
-   "p_up": 0.615,
-   "p_down": 0.385,
-   "liq": 4951,
+   "p_up": 0.62,
+   "p_down": 0.38,
+   "liq": 3550,
    "accepting": true,
-   "fair_up": 0.5977,
-   "edge_up": -0.0173,
-   "edge_down": 0.0173,
-   "tau_s": 326
+   "fair_up": 0.5985,
+   "edge_up": -0.0215,
+   "edge_down": 0.0215,
+   "tau_s": 144
+  },
+  {
+   "series": "sol-updown-5m",
+   "tag": "sht5",
+   "slug": "sol-updown-5m-1797642600",
+   "title": "Solana Up or Down - December 18, 8:10PM-8:15PM ET",
+   "sym": "SOLUSDT",
+   "win_s": 300,
+   "start": 1797642600,
+   "end": 1797642900,
+   "p_up": 0.685,
+   "p_down": 0.315,
+   "liq": 1678,
+   "accepting": true,
+   "fair_up": 0.3643,
+   "edge_up": -0.3207,
+   "edge_down": 0.3207,
+   "tau_s": 143
   },
   {
    "series": "btc-updown-1h",
@@ -64,22 +100,35 @@
    "win_s": 3600,
    "start": 1797642000,
    "end": 1797645600,
-   "p_up": 0.475,
-   "p_down": 0.525,
-   "liq": 7863,
+   "p_up": 0.465,
+   "p_down": 0.535,
+   "liq": 7967,
    "accepting": true,
-   "fair_up": 0.5954,
-   "edge_up": 0.1204,
-   "edge_down": -0.1204,
-   "tau_s": 3030
+   "fair_up": 0.529,
+   "edge_up": 0.064,
+   "edge_down": -0.064,
+   "tau_s": 2846
   }
  ],
  "cal": {
   "n": 500,
-  "brier": 0.1896,
-  "acc": 59.6
+  "brier": 0.1907,
+  "acc": 59.4
  },
  "settled": [
+  {
+   "question": "Bitcoin Up or Down - December 18, 8:05PM-8:10PM ET",
+   "slug": "btc-updown-5m-1797642300",
+   "outcome": "Down",
+   "entry": 0.53,
+   "exit": 0.0,
+   "ret_pct": -100.0,
+   "strategy": "sht5",
+   "opened": "2026-12-19T01:06:28Z",
+   "closed": "2026-12-19T01:12:28Z",
+   "invalid": false,
+   "reason": "official market resolution, loss"
+  },
   {
    "question": "Ethereum Up or Down - December 18, 8:00PM-8:05PM ET",
    "slug": "eth-updown-5m-1797642000",
@@ -222,19 +271,6 @@
    "closed": "2026-12-19T00:33:15Z",
    "invalid": false,
    "reason": "official market resolution, win"
-  },
-  {
-   "question": "Bitcoin Up or Down - December 18, 7:15PM-7:30PM ET",
-   "slug": "btc-updown-15m-1797639300",
-   "outcome": "Up",
-   "entry": 0.14,
-   "exit": 0.0005,
-   "ret_pct": -99.64,
-   "strategy": "sht15",
-   "opened": "2026-12-19T00:24:39Z",
-   "closed": "2026-12-19T00:33:14Z",
-   "invalid": true,
-   "reason": "official market resolution, loss, EXCLUDED from stats"
   }
  ]
 }
